@@ -68,6 +68,52 @@ const AGENCIES = [
 
 const DIGESTS = {
 
+  "2026-11-29": {
+    date: "November 29, 2026",
+    stories: [
+      {
+        agency: "SpaceX",
+        category: "Launch",
+        headline: "SpaceX Falcon 9 Lifts Off From Cape Canaveral on Schedule at 10:47 a.m. EST With Northrop Grumman NG-25 Cygnus XL — Booster Sticks Ninth-Flight Landing Zone 40 Return as Final ISS Cargo Delivery of 2026 Departs Earth",
+        body: "SpaceX's Falcon 9 rocket lifted off on schedule from Space Launch Complex 40 at Cape Canaveral Space Force Station, Florida, at 10:47 a.m. Eastern Time on Sunday, carrying Northrop Grumman's Cygnus XL cargo spacecraft toward the International Space Station on the NG-25 resupply mission — the final scheduled ISS cargo launch of the year. The first-stage booster, making its ninth flight, separated cleanly and executed a successful return landing at Landing Zone 40 at Cape Canaveral, the booster's third consecutive land-based return at the Florida facility. Cygnus XL was deployed successfully into a lower elliptical parking orbit from which it will conduct a two-day phasing sequence of burns before arriving at the station on the morning of December 1. The launch had been given a 60 percent chance of favorable weather at liftoff due to concerns over thick cloud cover, but conditions cleared sufficiently to allow the on-time departure.",
+        sourceUrl: "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+        timestamp: "2026-11-29T15:47:00Z"
+      },
+      {
+        agency: "NASA",
+        category: "ISS Operations",
+        headline: "Cygnus NG-25 XL Departs Earth Carrying 5,000 Kilograms of Science, Food, and Spare Hardware for Expedition 75 — Space Crops Investigation Leads a Manifest Aimed at Self-Sufficiency Research as Spacecraft Tracks Toward December 1 ISS Arrival",
+        body: "Northrop Grumman's Cygnus XL spacecraft, designated NG-25, departed Earth today aboard a SpaceX Falcon 9, carrying approximately 5,000 kilograms of science investigations, food, spare hardware, and crew provisions for the six-member Expedition 75 crew aboard the International Space Station. The manifest's headline science payload is a package focused on space-grown crop research intended to advance in-orbit food production systems essential for long-duration Moon and Mars missions, building on the fresh-harvest successes reported by the crew during this week's Thanksgiving celebration. NG-25 represents the final scheduled cargo delivery to the ISS in 2026, ensuring the Expedition 75 crew enters the new year with fully stocked pantry and science supplies. Robotic arm capture at the ISS is targeted for approximately 4 a.m. Eastern on December 1, with berthing to the Earth-facing port of the Unity module planned shortly after.",
+        sourceUrl: "https://orbital-wire.com/launch-mission-tracking/cygnus-xl-falcon-9-cape-canaveral-launch/",
+        timestamp: "2026-11-29T16:00:00Z"
+      },
+      {
+        agency: "Blue Origin",
+        category: "Business",
+        headline: "Google Books Blue Origin's New Glenn to Launch Project Suncatcher AI Orbital Data Center Satellites in Q1 2029 — Each TPU-Laden Spacecraft to Carry the Compute Density of a Full Data Center Rack to Sun-Synchronous Orbit",
+        body: "Alphabet has contracted Blue Origin to fly a dedicated New Glenn launch carrying the first tranche of Google's Project Suncatcher satellites to sun-synchronous orbit in the first quarter of 2029, positioning New Glenn as one of the heaviest-lift vehicles in the emerging market for orbital computing infrastructure. Each satellite is designed to carry Google Tensor Processing Units and delivers roughly the compute density of a data center rack, with sun-synchronous orbit selected because near-continuous solar illumination allows onboard power generation that Google claims can reach up to eight times the yield achievable at the Earth's surface under comparable panel area. The contract comes while New Glenn remains grounded following a launchpad explosion during a hot-fire test at Cape Canaveral in May 2026, with Blue Origin's return-to-flight now targeted for January 2027 as the company races to complete launchpad repairs. Financial terms were not disclosed, and Google did not announce how many total satellites it ultimately plans to build in the full Suncatcher constellation.",
+        sourceUrl: "https://blog.google/innovation-and-ai/models-and-research/google-research/blue-origin-project-suncatcher-partnership/",
+        timestamp: "2026-11-29T13:00:00Z"
+      },
+      {
+        agency: "ESA",
+        category: "International Cooperation",
+        headline: "ESA and ISRO Sign Five-Year Extension of Cooperation Agreement Through January 2032 — Expanded Framework Now Covers Space Weather and Human Exploration, Alongside New Joint Statement of Intent on Lunar Human Spaceflight Interoperability",
+        body: "The European Space Agency and the Indian Space Research Organisation exchanged letters extending their bilateral Cooperative Agreement by a further five years to January 8, 2032, expanding its scope beyond its original terms to cover space weather monitoring and human and robotic exploration for the first time. Alongside the agreement extension, the two agencies issued a joint statement of intent on human spaceflight that declares their aim to collaborate initially in low Earth orbit and subsequently toward the Moon, with an immediate focus on ensuring interoperability between their respective rendezvous and docking systems. The expanded framework reflects deepening practical ties: ESA's BepiColombo mission carries ISRO-contributed instrumentation, and both agencies are independently advancing toward crewed missions — ESA through the Artemis programme and ISRO through Gaganyaan, whose first crewed flight is targeted for 2027. The extended agreement also formalises the joint ISRO-ESA-GEOGLAM agriculture monitoring workshop series, the latest edition of which opens at ESRIN in Frascati on November 30.",
+        sourceUrl: "https://www.esa.int/articles/news-media/esa-and-isro-extend-and-broaden-cooperation-agreement",
+        timestamp: "2026-11-29T09:00:00Z"
+      },
+      {
+        agency: "CNSA",
+        category: "Human Spaceflight",
+        headline: "Shenzhou-23 Crew Seals Hatch and Completes Final Stowage Ahead of Monday Undocking — Muhammad Zeeshan Ali and Chinese Crewmates Prepare for November 30 Reentry and Inner Mongolia Landing That Closes Pakistan's Historic First Tiangong Chapter",
+        body: "The three-member Shenzhou-23 crew completed final equipment stowage, biological sample transfer verification, and pressure integrity checks in preparation for undocking from Tiangong's forward port on November 30, with landing at the Dongfeng landing zone in Inner Mongolia targeted for later the same day, the China Manned Space Agency confirmed Sunday. Pakistani payload specialist Muhammad Zeeshan Ali formally concluded his in-orbit duties during Saturday's handover session, in which sealed cyanobacteria samples from his primary experiment were transferred to the resident Shenzhou-24 crew for continued long-duration monitoring, cementing the central mechanism of CMSA's international guest-researcher model. Ali's presence aboard Tiangong drew record public interest in space science education across Pakistan, with three orbit-to-ground school broadcasts delivered during his stay. Ground recovery teams are already deployed to Inner Mongolia ahead of what is expected to be a nominal ballistic reentry and parachute landing to close the first chapter of Tiangong as an internationally crewed outpost.",
+        sourceUrl: "https://english.news.cn/space",
+        timestamp: "2026-11-29T06:00:00Z"
+      }
+    ]
+  },
+
   "2026-11-28": {
     date: "November 28, 2026",
     stories: [
