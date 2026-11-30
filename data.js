@@ -68,6 +68,52 @@ const AGENCIES = [
 
 const DIGESTS = {
 
+  "2026-11-30": {
+    date: "November 30, 2026",
+    stories: [
+      {
+        agency: "CNSA",
+        category: "Human Spaceflight",
+        headline: "Shenzhou-23 Touches Down at Dongfeng Landing Zone With Pakistan's Muhammad Zeeshan Ali Aboard, Closing China's Historic First International Crewed Mission — All Three Crew Members in Good Physical Condition After Pre-Dawn Parachute Landing in Inner Mongolia",
+        body: "The Shenzhou-23 crewed capsule touched down at the Dongfeng landing zone in Inner Mongolia at 5:21 a.m. Beijing Time on Monday, returning mission commander Zhang Zhiyuan, Pakistani payload specialist Muhammad Zeeshan Ali, and taikonaut Li Jiaying to Earth following a six-day stay aboard the Tiangong space station, with the China Manned Space Agency declaring the landing a complete success. Ali became the first foreign national to fly aboard a Chinese crewed spacecraft, conducting cyanobacteria photosynthesis experiments in microgravity and delivering three live orbital broadcasts to schools across Pakistan, with his sealed biological samples transferred to the resident Shenzhou-24 crew for continued long-duration monitoring before departure. Ground recovery teams had pre-positioned at the Dongfeng site hours before dawn, tracking the capsule as it descended under parachute through the dark Inner Mongolian sky and carrying out post-landing medical checks that confirmed all three crew members were in good physical condition. The successful landing closes the opening chapter of Tiangong as an internationally crewed outpost and validates CMSA's emerging guest-researcher model, in which visiting foreign astronauts design experiments whose sample chains continue under the resident crew after their return to Earth.",
+        sourceUrl: "https://en.people.cn/n3/2026/1130/c90000-20524382.html",
+        timestamp: "2026-11-29T21:21:00Z"
+      },
+      {
+        agency: "SpaceX",
+        category: "Commercial Space",
+        headline: "FCC Grants SpaceX Conditional Approval to Deploy Up to One Million Starmind Orbital AI Data-Center Satellites — Order Rejects Amazon Kuiper and Viasat Challenges, Sets 2033 First-Flight Deadline, and Defers High-Orbit Debris Disposal Rules",
+        body: "The U.S. Federal Communications Commission's Space Bureau conditionally approved SpaceX's Starmind application on November 25, authorising the company to deploy up to one million orbital AI data-center satellites in low Earth orbit in what the agency described as the largest single satellite authorisation it had ever processed, while rejecting petitions to block the licence filed by Amazon's Kuiper Systems, Viasat, and the American Astronomical Society. The order requires SpaceX to place its first licensed Starmind spacecraft into its assigned orbit and operate it by November 25, 2033, with constellation build-out milestones set at ten percent by 2035, fifty percent by 2038, and full deployment by 2040, after which the authorisation would lapse. The FCC deferred ruling on SpaceX's debris disposal plan for the portion of the constellation flying above 600 kilometres and declined jurisdiction over the constellation's potential impacts on optical astronomy, referring those concerns to other regulatory bodies, while finding the sub-600-kilometre disposal plan compliant. Elon Musk has indicated SpaceX targets the first Starmind launches in the third quarter of 2027, placing the network in direct competition with Blue Origin's Project Sunrise, whose competing 51,600-satellite orbital computing application remains under FCC review.",
+        sourceUrl: "https://www.space.com/space-exploration/launches-spacecraft/green-light-for-starmind-spacex-gets-approval-to-deploy-1-million-ai-satellites",
+        timestamp: "2026-11-25T20:00:00Z"
+      },
+      {
+        agency: "ESA",
+        category: "Launch Vehicle",
+        headline: "Isar Aerospace Unveils Spectrum Super Heavy Concept, a 101-Metre Fully Reusable Rocket Targeting 50 Tonnes to LEO With 2031 First-Flight Goal — German Startup Extends September Orbital Success Into Push for Falcon 9-Class European Launcher",
+        body: "German launch company Isar Aerospace announced the Spectrum Super Heavy concept on Monday, revealing a 101-metre fully reusable launch vehicle designed to deliver up to 50 metric tonnes to low Earth orbit — roughly tenfold the payload capacity of the existing Spectrum rocket, which successfully reached orbit from Andøya Spaceport in Norway in September 2026 on its second flight, becoming the first orbital launch from continental Europe by a commercial provider. The company said Spectrum Super Heavy targets a first flight no earlier than 2031, with the design featuring an integrated reusable first stage and a staged-combustion propulsion system built on Isar's Spectrum engine heritage; a European launch site is under consideration but has not been announced. The announcement makes Isar the first European commercial launch company to publicly pursue a heavy-lift, fully reusable vehicle in the Falcon 9 and New Glenn performance class, extending competitive pressure on legacy European providers as New Space entrants increasingly target the institutional market. ESA's Boost! programme supported both Spectrum qualification flights, though the Super Heavy would require substantial additional funding rounds and regulatory clearances before entering detailed design.",
+        sourceUrl: "https://digg.com/science/ri4z9ac6",
+        timestamp: "2026-11-30T10:00:00Z"
+      },
+      {
+        agency: "NASA",
+        category: "ISS Operations",
+        headline: "Cygnus NG-25 XL Overcomes In-Flight Hurdle and Remains on Track for December 1 ISS Capture as Expedition 75 Crew Readies Robotic Arm — 11,000-Pound Manifest Includes Holiday Provisions and In-Orbit Food Production Research Hardware",
+        body: "Northrop Grumman's Cygnus XL spacecraft, designated NG-25, resolved a technical hurdle during its transit to the International Space Station on Monday and is on track for robotic arm capture by the Expedition 75 crew at approximately 4:00 a.m. Eastern Time on December 1, NASA confirmed, one day after its Falcon 9 launch from Cape Canaveral. The spacecraft is carrying approximately 11,000 pounds of science investigations, food, spare hardware, and holiday provisions, including hardware supporting the station crew's space-grown herb research — an ongoing investigation whose fresh-harvest results have been used by researchers to gauge the viability of closed-loop in-orbit food production systems for future long-duration exploration missions. Station flight controllers and crew members have been monitoring Cygnus XL's approach trajectory and rehearsed robotic arm operations in preparation for capture, with berthing to the Earth-facing port of the Unity module planned shortly after arm grapple. NG-25 represents the final scheduled cargo delivery to the ISS in 2026, ensuring the Expedition 75 crew enters the new year fully supplied with both science hardware and crew provisions.",
+        sourceUrl: "https://www.devdiscourse.com/article/science-environment/3632332-cygnus-capsule-overcomes-hurdle-to-resupply-iss",
+        timestamp: "2026-11-30T14:00:00Z"
+      },
+      {
+        agency: "ISRO",
+        category: "International Cooperation",
+        headline: "ISRO and ESA Delegates Open GEOGLAM Agriculture Monitoring Workshop at ESRIN Under Newly Extended Bilateral Agreement — Sentinel and EOS Satellite Data Exchange for Global Crop Tracking Leads Two-Day Technical Programme in Frascati",
+        body: "Scientists and engineers from the Indian Space Research Organisation and the European Space Agency opened a joint agriculture monitoring workshop at ESA's ESRIN facility in Frascati, Italy, on Monday, the first session to take place under the extended five-year Cooperation Agreement signed by the two agencies the previous day alongside a new joint statement of intent on human spaceflight interoperability. The workshop, the latest in the ISRO-ESA series aligned with the UN GEOGLAM initiative, focuses on combining imagery from India's Resourcesat and EOS Earth observation satellites with ESA's Copernicus Sentinel fleet to generate seasonal crop condition assessments across South Asia, Europe, and sub-Saharan Africa. Data products from earlier editions of the workshop have contributed to crop forecasts used by the UN Food and Agriculture Organization and national agricultural ministries in both blocs, while also generating joint peer-reviewed publications that have deepened ISRO's scientific collaboration footprint with European research institutions. The two-day technical programme includes sessions on spectral indices for crop stress detection, soil moisture assimilation, and a planning discussion for integrating future Indian SAR satellite imagery with Sentinel-1 radar observations.",
+        sourceUrl: "https://www.esa.int/articles/news-media/esa-and-isro-extend-and-broaden-cooperation-agreement",
+        timestamp: "2026-11-30T09:00:00Z"
+      }
+    ]
+  },
+
   "2026-11-29": {
     date: "November 29, 2026",
     stories: [
