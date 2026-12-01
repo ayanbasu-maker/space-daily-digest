@@ -68,6 +68,52 @@ const AGENCIES = [
 
 const DIGESTS = {
 
+  "2026-12-01": {
+    date: "December 1, 2026",
+    stories: [
+      {
+        agency: "NASA",
+        category: "ISS Operations",
+        headline: "Expedition 75 Crew Uses Canadarm2 to Capture Cygnus XL NG-25 at 2:35 a.m. EST, Completing Final ISS Cargo Delivery of 2026 — 11,000-Pound Manifest Now Berthed at Unity's Earth-Facing Port, Supplying Science Hardware and Holiday Provisions Through the New Year",
+        body: "NASA astronauts Jessica Watkins and Luke Delaney successfully captured the Northrop Grumman Cygnus XL cargo spacecraft, designated NG-25, using the International Space Station's Canadarm2 robotic arm at 2:35 a.m. Eastern Time on Tuesday, completing the approach sequence that began when the spacecraft departed Cape Canaveral aboard a SpaceX Falcon 9 on November 29. Ground controllers subsequently commanded the arm to berth Cygnus XL to the Earth-facing port of the Unity module, where the crew will spend the coming weeks unloading approximately 11,000 pounds of science investigations, spare hardware, food, and crew provisions, including hardware supporting the station's space-grown herb and food-production research programme. The NG-25 mission represents the final scheduled cargo delivery to the ISS in 2026, ensuring the six-member Expedition 75 crew enters the new year with fully stocked pantry and science supplies as they near the halfway point of their projected six-month tour. The successful capture also closes out what has been an unusually active November for ISS operations, which included Thanksgiving celebrations featuring fresh-harvested station-grown herbs and the arrival and departure of the Shenzhou-23 crew from Tiangong over the same two-week window.",
+        sourceUrl: "https://nasa.gov/blogs/spacestation/2026/12/01/cygnus-xl-cargo-craft-approaching-station-for-robotic-capture-2",
+        timestamp: "2026-12-01T07:35:00Z"
+      },
+      {
+        agency: "NASA",
+        category: "Space Science",
+        headline: "NASA Schedules December 7 AGU Live Stream for Roman Space Telescope First Science Images, Setting Up Year-End Milestone — 300-Megapixel Wide Field Instrument to Reveal Initial Deep-Sky Survey Fields in Embargo Lift at 3:30 p.m. EST",
+        body: "NASA announced it will release the first science images from its Nancy Grace Roman Space Telescope during a live broadcast from the American Geophysical Union Annual Meeting in San Francisco on Monday, December 7, at 3:30 p.m. Eastern Time — just over three months after the telescope launched on August 30, 2026, and completed its journey to the Sun–Earth L2 Lagrange point. Media registered with AGU will receive an embargoed preview at noon Eastern on December 7, with NASA Administrator Jared Isaacman expected to speak at an accompanying plenary session beginning at 2:45 p.m. Eastern. The images will showcase the science-quality performance of Roman's 300-megapixel Wide Field Instrument, which conducted initial test observations in September — work that confirmed the instrument was operating within mission parameters but intentionally used a stowed, out-of-focus configuration rather than the aligned optics of the final science configuration. Full science operations, including Roman's flagship multi-year dark energy survey, are scheduled to begin in January 2027, making the December 7 release an early preview of the telescope's capability to map billions of galaxies across cosmic history.",
+        sourceUrl: "https://news.agu.org/press-release/first-images-from-nancy-grace-roman-space-telescope-to-premiere-at-2026-agu-annual-meeting-in-san-francisco/",
+        timestamp: "2026-12-01T18:00:00Z"
+      },
+      {
+        agency: "ESA",
+        category: "Space Science",
+        headline: "ESA's Euclid Telescope Discovers Most Distant Quasar Ever Found — J1504+6252 'Dún Aonghasa' at Redshift 8.13 Existed Just 630 Million Years After the Big Bang, Hosting a 360-Million-Solar-Mass Black Hole Whose Rapid Growth Challenges Cosmological Models",
+        body: "The European Space Agency's Euclid dark-universe telescope has discovered the most distant quasar ever confirmed, designated J1504+6252 and nicknamed Dún Aonghasa, sitting at a redshift of 8.13 — placing it in a universe just 630 million years old — and powering an active galactic nucleus whose central black hole has already accumulated 360 million solar masses, according to a paper by J. Wolf et al. published in Astronomy & Astrophysics on November 24. The object was identified among millions of sources in roughly 18 months of Euclid survey data and subsequently confirmed through follow-up spectroscopy by the Keck Observatory, the Large Binocular Telescope, the NASA/ESA Hubble Space Telescope, and finally the NASA/ESA/CSA James Webb Space Telescope, which pinned down its precise redshift and spectral properties. The discovery surpasses the previous Euclid quasar record — set in July 2026 when the mission announced 31 high-redshift quasars including EUCL J172902.75+641018.1 at z ≈ 7.77 — by approximately 40 million years, pushing the confirmed quasar horizon closer to cosmic dawn than any prior survey had reached. Dún Aonghasa's outsized black hole for such an early epoch raises compelling questions about whether standard accretion models can explain its rapid growth, with the team proposing that an unusually massive primordial seed black hole, rather than extreme accretion rates, may account for the observed mass.",
+        sourceUrl: "https://www.esa.int/articles/about-us/directorates/science/euclid/euclid-discovers-the-most-ancient-quasar-in-the-universe",
+        timestamp: "2026-11-24T00:00:00Z"
+      },
+      {
+        agency: "ISRO",
+        category: "Launch Vehicle",
+        headline: "ISRO Chairman Confirms PSLV Return to Flight Now Targets January 2027 After Back-to-Back Third-Stage Failures — Roll-Rate Anomaly Review Complete, Ground Static Test Finished, But Full Vehicle Integration Still Weeks Away as 2026 Launch Tally Falls Short of Target",
+        body: "ISRO chairman V. Narayanan confirmed on Tuesday that the agency's next PSLV launch is now expected no earlier than January 2027, slipping from an earlier late-2026 target, as engineers complete root-cause analysis and corrective modifications following two successive failures — PSLV-C61 in May 2025 and PSLV-C62 in January 2026 — both of which involved anomalies during third-stage operation, though with different root causes. For PSLV-C62 specifically, investigators determined that a roll-rate deviation in flight control software near the end of third-stage burn sent the vehicle off its planned trajectory, and ISRO confirmed this month that a corrective ground static test of the upgraded third stage has been completed at the Propulsion Complex in Mahendragiri. Full vehicle integration for the return-to-flight mission has not yet begun, and the agency has not publicly named the payload, though Larsen & Toubro and Hindustan Aeronautics — which hold contracts for five PSLV vehicles as part of ISRO's commercial hand-off programme — are watching closely, as their own assembly schedules depend on ISRO clearing the technical review first. The slippage means ISRO will fall significantly short of its annual target of 17 launches for the financial year ending March 2027, with this year's tally standing at nine successful missions as of December 1.",
+        sourceUrl: "https://www.businesstoday.in/india/story/isro-to-launch-pslv-next-month-after-two-successive-failures-says-report-570469-2026-12-01",
+        timestamp: "2026-12-01T10:00:00Z"
+      },
+      {
+        agency: "Blue Origin",
+        category: "Business",
+        headline: "Blue Origin Shelves Orbital Reef Commercial Station and Withdraws From Future NASA CLD Funding Rounds — Company Redirects Capital and Engineering Focus Entirely to Blue Moon Lunar Lander, New Glenn Heavy Lift, and Long-Term Cislunar Infrastructure",
+        body: "Blue Origin has decided to stop pursuing further NASA funding for Orbital Reef, the commercial low Earth orbit destination it was developing with Sierra Space and Boeing under NASA's Commercial Low Earth Orbit Destinations programme, the company disclosed this month, redirecting all capital and engineering resources toward its Blue Moon lunar lander, New Glenn heavy-lift rocket, and broader cislunar infrastructure ambitions. The company told partners that it views crewed lunar transportation as a larger near-term opportunity than a commercial station, particularly after securing its Blue Moon lander contract and observing growing government and commercial demand for lunar logistics as NASA's Artemis programme matures past its initial crewed sortie phase. The withdrawal leaves Sierra Space and Boeing as the remaining Orbital Reef partners, though the viability of the programme without Blue Origin's launch and propulsion contributions is now in question; neither company has publicly announced whether Orbital Reef will continue under a revised structure or be wound down entirely. The move marks a significant strategic pivot for Blue Origin as it simultaneously manages the aftermath of New Glenn's May 2026 launchpad explosion and races toward a January 2027 return-to-flight date, with Google's Project Suncatcher contract representing the first major payload commitment to ride a restored New Glenn.",
+        sourceUrl: "https://www.geekwire.com/2026/blue-origin-space-station-on-hold-moon/",
+        timestamp: "2026-11-14T14:00:00Z"
+      }
+    ]
+  },
+
   "2026-11-30": {
     date: "November 30, 2026",
     stories: [
