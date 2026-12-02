@@ -68,6 +68,60 @@ const AGENCIES = [
 
 const DIGESTS = {
 
+  "2026-12-02": {
+    date: "December 2, 2026",
+    stories: [
+      {
+        agency: "SpaceX",
+        category: "Commercial Space",
+        headline: "NVIDIA and SpaceX Unveil Kyber Galaxy at GTC Washington — Space-Hardened Vera Rubin NVL72 Rack Packs 72 Rubin GPUs Into Half-Ton Orbital Data Center Unit Destined for Starmind Constellation Beginning Q3 2027",
+        body: "NVIDIA and SpaceX jointly unveiled Kyber Galaxy at GTC Washington D.C. on Tuesday, revealing the space-qualified rack-scale AI supercomputer at the heart of SpaceX's Starmind orbital data center constellation — a radiation-tolerant version of NVIDIA's Vera Rubin NVL72 platform that integrates 72 Rubin GPUs with 36 Vera CPUs in a chassis roughly one-third the volume of its terrestrial counterpart, weighing approximately 500 kilograms. The system is designed to process AI inference workloads entirely in orbit and downlink results through SpaceX's existing Starlink backbone, with NVIDIA positioning Kyber Galaxy as capable of handling large-language model inference, satellite imagery analysis, and other computationally intensive tasks without round-tripping data to ground-based data centers. SpaceX has indicated that the first Kyber Galaxy-equipped Starmind satellites are targeted for launch aboard Starship in the third quarter of 2027, with the full million-satellite constellation scaling through the early 2030s under the FCC authorisation granted on November 25. Financial analysts have estimated that building out the constellation at scale could require SpaceX to procure approximately $19 billion worth of NVIDIA chips annually, though both companies have declined to confirm that figure, and SpaceX has warned investors that orbital computing involves unproven technologies with uncertain commercial viability.",
+        sourceUrl: "https://www.technology.org/2026/12/02/nvidia-kyber-galaxy-space-data-center-vera-rubin-spacex/",
+        timestamp: "2026-12-02T14:00:00Z"
+      },
+      {
+        agency: "SpaceX",
+        category: "Launch Vehicle",
+        headline: "SpaceX Eyes NET December 10 for Starship Flight 16 Debut at Kennedy Space Center LC-39A — Ship 43 in Final Bay 2 Preparations as Florida Pad Clears Deluge and Quick-Disconnect Tests Ahead of Historic First Florida Starship Launch",
+        body: "SpaceX is targeting no earlier than December 10 for Starship Flight 16, the mission that would mark the first-ever Starship launch from Launch Complex 39A at NASA's Kennedy Space Center in Florida, with Ship 43 and Booster 23 nearing readiness at Starbase while pad qualification work at LC-39A enters its final phase, according to multiple tracking sources. The Florida facility completed ship quick-disconnect and full flame-trench deluge testing this week, clearing the last major pad-side milestones before hardware can physically arrive from Boca Chica; SpaceX still requires an active FAA flight license specifically covering Starship operations from LC-39A before any launch attempt can proceed. The FAA approved the Final Environmental Impact Statement for annual Starship operations at the Kennedy site on January 30, 2026, authorising up to 44 launches per year, but the mission-specific launch licence remains under review. Flight 16 follows the successful Flight 15 on November 13, during which Booster 22 diverted safely to the ocean after an anomaly, while Ship 42 completed a full ascent and ocean splashdown; the mission is expected to target Starlink-payload delivery as SpaceX validates LC-39A's high flight-rate infrastructure ahead of Artemis and commercial crew commitments.",
+        sourceUrl: "https://tech-insider.org/spacex-lc-39a-florida-pad-key-test-2026/",
+        timestamp: "2026-12-02T18:00:00Z"
+      },
+      {
+        agency: "NASA",
+        category: "Space Science",
+        headline: "Roman Space Telescope Science Community Forum Confirms December 7 First-Images Livestream and December 8 Data-Access Briefing — Commissioning Teams Report Wide-Field Instrument Performing Within Specification Ahead of January 2027 Science Operations Start",
+        body: "NASA's Nancy Grace Roman Space Telescope mission team convened a science community forum this week to finalise logistics for the December 7 first-images livestream at the AGU Annual Meeting in San Francisco — confirming a 3:30 p.m. Eastern broadcast from the Moscone Center with NASA Administrator Jared Isaacman appearing at a 2:45 p.m. fireside chat moderated by journalist Alex Witze, followed by a December 8 data-access and analysis-resources briefing covering commissioning status and the timeline to full science operations on January 1, 2027. Commissioning teams indicated that the Wide Field Instrument's 300-megapixel detector array is performing within specification and that all five focal-plane modules are operating at their design temperatures, with instrument characterisation activities, including point-spread function mapping and distortion calibration, proceeding on schedule after the telescope's August 30 Falcon Heavy launch to the Sun–Earth L2 Lagrange point. The December 7 release will show science-quality imaging from the instrument's aligned optics configuration, in contrast to the September out-of-focus engineering test frames that confirmed basic detector health, and the team noted that embargoed media previews will be distributed at noon Eastern on December 7 to journalists registered with AGU. The reveal sets up an unusually compressed schedule: Roman will transition from first-light demonstration to full primary-science survey operations in roughly three weeks, making it one of the fastest commissioning-to-science timelines in flagship astrophysics mission history.",
+        sourceUrl: "https://science.nasa.gov/astrophysics/programs/cosmic-origins/community/romans-first-images-to-be-revealed/",
+        timestamp: "2026-12-02T16:00:00Z"
+      },
+      {
+        agency: "Blue Origin",
+        category: "Launch Vehicle",
+        headline: "Blue Origin CEO Dave Limp Issues All-Hands Memo Confirming New Glenn Return-to-Flight Target of January 2027 — Launchpad Reconstruction at LC-36 in New Configuration, Amazon Leo Payload First in Queue as Company Races to Restore Cadence After May Explosion",
+        body: "Blue Origin CEO Dave Limp confirmed in an all-hands memo circulated this week that the company's New Glenn heavy-lift rocket is targeting a return-to-flight attempt no earlier than January 2027, formalising what SpaceNews and CNBC had reported in November as an internal slip from the previously stated year-end 2026 target, attributing the schedule shift primarily to the pace of launchpad reconstruction at Launch Complex 36 at Cape Canaveral. The May 28, 2026 explosion, which NASA and NTSB investigators traced to a main oxygen valve failure on one of the BE-4 engines during a hot-fire acceptance test, destroyed the original launch mount configuration; Blue Origin elected to rebuild the pad in a redesigned layout rather than restore the original structure, a decision that added several months to the return schedule but is expected to improve long-term operational throughput. Limp's memo described the January target as firm, stated that all BE-4 engine hardware from the investigation has been recovered and analysed, and said a corrective modification to the oxygen valve design has been validated in standalone testing. Amazon's first batch of Project Kuiper Leo broadband satellites is the leading manifest candidate for the return-to-flight mission, with Blue Moon lunar lander test articles queued behind it as the company builds toward its Artemis crew transportation commitment.",
+        sourceUrl: "https://spacenews.com/blue-origin-pushes-back-new-glenn-return-to-flight-to-early-2027/",
+        timestamp: "2026-12-02T12:00:00Z"
+      },
+      {
+        agency: "ESA",
+        category: "Launch Vehicle",
+        headline: "Arianespace Confirms Ariane 6 Flight VA272 for December 17 With Metop-SGB1 Weather Satellite — Sixth Ariane 6 Launch of 2026 Would Place Europe's Next-Generation Polar-Orbit Meteorological Sentinel Into 800 km Sun-Synchronous Orbit for EUMETSAT",
+        body: "Arianespace confirmed this week that Ariane 6 flight VA272 is scheduled for December 17, 2026 at 21:36 Kourou local time (00:36 UTC December 18), carrying the EUMETSAT Metop-SGB1 meteorological satellite aboard an Ariane 62 configuration from Europe's Spaceport in French Guiana — a mission that would become the sixth Ariane 6 launch of 2026 and the launcher's eleventh flight overall since its 2024 debut. Metop-SGB1 is the first spacecraft in EUMETSAT's second-generation polar-orbit MetOp series and will join the existing Metop-A, -B, and -C fleet in providing near-real-time atmospheric temperature and humidity profiles used by global numerical weather prediction models, including ECMWF's widely cited medium-range forecasts. The VA272 mission follows VA271, which successfully deployed 36 Amazon Kuiper low-orbit broadband satellites on November 24 — a milestone that validated Ariane 6's ability to manage multi-satellite dispense sequences — though that launch had suffered a brief delay due to a technical anomaly in ground support systems, prompting an additional engine controller validation test completed in late November. With VA272 scheduled before year-end, Arianespace would close 2026 having executed six Ariane 6 missions, meeting the cadence target set after the launcher returned to service in June following its 2024 inaugural flight.",
+        sourceUrl: "https://europeanspaceflight.com/arianespace-completes-10th-ariane-6-flight-with-next-expected-on-17-december/",
+        timestamp: "2026-12-02T10:00:00Z"
+      },
+      {
+        agency: "ISRO",
+        category: "Human Spaceflight",
+        headline: "ISRO Pushes Gaganyaan-1 Uncrewed Orbital Test to February 2027 After Additional Crew Module Re-Entry System Validation Demands — Crewed Mission Now No Earlier Than Late 2027 as Chairman Narayanan Cites Parachute Cluster Qualification in Extended Reviews",
+        body: "ISRO chairman V. Narayanan confirmed this week that Gaganyaan-1, the agency's first uncrewed orbital test of the full crew module and service module stack, has slipped to no earlier than February 2027, moving back from an earlier Q4 2026 target after engineers completed additional testing that surfaced qualification margin requirements for the crew module's parachute cluster system used during atmospheric re-entry and splashdown. The parachute cluster must demonstrate adequate deployment reliability at a range of drogue-extraction altitudes and capsule spin rates before the agency's human spaceflight programme's safety board will sign off on the full orbital flight profile, and the additional qualification test campaign, which involves dummy-load drop tests at the Aerial Delivery Research and Development Establishment in Agra, is not expected to conclude before December's end. The delay pushes the first crewed Gaganyaan mission — in which three ISRO-trained astronauts would fly a multi-day orbital mission — to late 2027 at the earliest, as the uncrewed test must be fully evaluated before crew certification can proceed. ISRO also reiterated that the agency's overall 2026-27 financial-year launch count stands at nine, with the PSLV return-to-flight mission expected in January and the LVM3-M7 mission carrying GSAT-N3 to geostationary orbit slated for the first quarter of 2027.",
+        sourceUrl: "https://forum.nasaspaceflight.com/index.php?topic=61951.0",
+        timestamp: "2026-12-02T08:00:00Z"
+      }
+    ]
+  },
+
   "2026-12-01": {
     date: "December 1, 2026",
     stories: [
