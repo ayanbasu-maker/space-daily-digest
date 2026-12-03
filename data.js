@@ -68,6 +68,44 @@ const AGENCIES = [
 
 const DIGESTS = {
 
+  "2026-12-03": {
+    date: "December 3, 2026",
+    stories: [
+      {
+        agency: "NASA",
+        category: "Space Science",
+        headline: "Europa Clipper Executes Final Earth Gravity Assist on December 3, Sweeping Past at 3,140 km for Critical Speed Boost Toward Jupiter — All Nine Science Instruments Calibrating During 20:14 UTC Closest Approach as Spacecraft Locks In Trajectory for 2030 Arrival",
+        body: "NASA's Europa Clipper spacecraft executed its final Earth gravity assist flyby on Thursday, December 3, 2026, sweeping past at approximately 3,140 kilometers altitude at 20:14 UTC west of Africa, using Earth's gravitational pull to significantly boost its velocity and reduce the propellant load required for the remaining cruise to Jupiter. Mission controllers activated all nine science instruments during the approach to perform calibration observations of Earth's magnetosphere, atmosphere, and surface, validating instrument configurations in an operational-planet environment before the spacecraft reaches the Jovian system. Europa Clipper, NASA's largest deep-space spacecraft with a launch mass of approximately 6,000 kilograms, completed a previous gravity assist at Mars in March 2025, and today's Earth flyby is the final major trajectory maneuver before Jupiter orbit insertion in April 2030, when a Ganymede gravity assist will complete the final approach. The spacecraft is designed to conduct 49 close flybys of Jupiter's moon Europa to characterise its subsurface ocean and assess its potential to support life.",
+        sourceUrl: "https://www.technology.org/2026/12/03/europa-clipper-earth-flyby-final-gravity-assist-jupiter/",
+        timestamp: "2026-12-03T20:14:00Z"
+      },
+      {
+        agency: "NASA",
+        category: "Human Spaceflight",
+        headline: "NASA Astronaut Application Window Closes at 11:59 p.m. EST Tonight — Candidates Competing for Next Cohort Must Meet New Pilot-Track Pathway Requirements as Agency Recruits for Artemis Lunar Surface Missions and Commercial Station Operations Through the Early 2030s",
+        body: "The application window for NASA's next astronaut candidate class closed at 11:59 p.m. Eastern Time on Thursday, December 3, 2026, drawing the curtain on a recruitment cycle that opened November 7 and mirrors the competitive 2024 round that attracted more than 8,000 applicants before yielding ten candidates selected in 2025. Eligible applicants must be U.S. citizens holding a master's degree or higher in a STEM discipline with at least three years of relevant professional experience, or 1,000 hours of pilot-in-command time under a new pilot-track pathway that NASA has formally reintroduced for the first time since the shuttle era. The selected candidates, expected to be announced in late 2027 and reporting for training at Johnson Space Center in winter 2027–2028, will be prepared for missions aboard commercial crew vehicles, the International Space Station, and NASA's Artemis program, which is targeting a crewed lunar surface landing in 2028 following the Artemis II orbital mission flown in April 2026. NASA Administrator Jared Isaacman has described the upcoming class as pivotal for establishing a continuous human presence both in low Earth orbit and at the lunar south pole over the following decade.",
+        sourceUrl: "https://nasa.gov/news-release/nasa-seeks-next-generation-of-explorers-to-join-astronaut-corps",
+        timestamp: "2026-12-03T23:59:00Z"
+      },
+      {
+        agency: "SpaceX",
+        category: "National Security Space",
+        headline: "SpaceX Pushes NROL-132 Classified NRO Falcon 9 Launch From Vandenberg to December 4 After December 3 Delay — 21-Flight-Veteran Booster and Of Course I Still Love You Droneship on Station for Fifth NRO Proliferated Constellation Mission of 2026",
+        body: "SpaceX shifted the launch of the NROL-132 National Reconnaissance Office mission to no earlier than December 4, 2026, after the December 3 attempt from Space Launch Complex 4E at Vandenberg Space Force Base was set back during pre-launch operations, with a three-hour window opening at 12:16 p.m. Pacific on Friday and a backup opportunity available Saturday. The mission carries an undisclosed payload consistent with the NRO's rapidly growing proliferated low-Earth-orbit reconnaissance constellation, whose classified architecture has expanded significantly since 2024 under a strategy replacing legacy large individual spacecraft with networked smaller satellites; NROL-132 is the fifth NRO proliferated launch of 2026. The Falcon 9 booster assigned to the mission is on its 21st flight, continuing SpaceX's established pattern of high booster reuse across both commercial and national security launches, and will recover on the Of Course I Still Love You droneship in the Pacific Ocean after stage separation. Space Launch Delta 30 at Vandenberg advised residents of Santa Barbara, San Luis Obispo, and Ventura counties to expect potential sonic booms depending on atmospheric conditions during booster reentry and landing.",
+        sourceUrl: "https://www.spacex.com/launches/nrol132",
+        timestamp: "2026-12-03T20:16:00Z"
+      },
+      {
+        agency: "CNSA",
+        category: "Space Science",
+        headline: "China Publishes Xuntian Space Survey Telescope Performance Preview Ahead of Early-2027 Long March 5B Launch — 2.5-Meter Mirror Promises 300-Times Hubble Field of View at Comparable Resolution, With Tiangong Docking Design Enabling First-Ever On-Orbit Observatory Servicing",
+        body: "Chinese space authorities published new technical performance previews for the Xuntian Space Survey Telescope this week, highlighting projected wide-field imaging capabilities ahead of its planned early-2027 launch on a Long March 5B rocket from Wenchang, positioning the instrument as a direct counterpart to NASA's Nancy Grace Roman Space Telescope in the global race to map the universe's dark energy and large-scale structure. Xuntian's 2.5-meter primary mirror is designed to survey approximately 40 percent of the sky at an angular resolution comparable to the Hubble Space Telescope while covering a field of view roughly 300 times larger per pointing, enabling deep multi-band surveys of billions of galaxies for cosmological science including weak gravitational lensing, baryonic acoustic oscillations, and galaxy evolution across cosmic time. A distinctive engineering feature of Xuntian is its co-orbital design that allows it to periodically rendezvous and dock with China's Tiangong space station, enabling the resident crew to perform instrument servicing, detector module swaps, and upgrades — a maintenance capability without precedent for any free-flying observatory in history. The telescope has experienced repeated schedule slippage since its original 2023 target, with the launch now firmly projected for early 2027 as engineering verification and integration activities near completion at CAST facilities in Beijing.",
+        sourceUrl: "https://tech.yahoo.com/science/articles/china-previews-powerful-xuntian-space-160000081.html",
+        timestamp: "2026-12-03T12:00:00Z"
+      }
+    ]
+  },
+
   "2026-12-02": {
     date: "December 2, 2026",
     stories: [
