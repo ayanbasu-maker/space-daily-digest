@@ -68,6 +68,52 @@ const AGENCIES = [
 
 const DIGESTS = {
 
+  "2026-12-04": {
+    date: "December 4, 2026",
+    stories: [
+      {
+        agency: "SpaceX",
+        category: "Commercial Space",
+        headline: "SpaceX Falcon 9 Lofts MDA CHORUS Radar Satellites From Cape Canaveral at 7:55 a.m. ET — Booster B1090 Sticks 15th Landing at LZ-1 as Canadian SAR Constellation Grows to Three Spacecraft, Forming Operational Pairing With Legacy Radarsat-2",
+        body: "SpaceX successfully launched the MDA CHORUS mission from Space Launch Complex 40 at Cape Canaveral Space Force Station on Friday, December 4, 2026, lifting off at 7:55 a.m. Eastern Time with a Falcon 9 carrying two synthetic aperture radar Earth-observation satellites for Canadian operator MDA Space, along with rideshare payloads including a mystery spacecraft designated Rose, manifested by SEOPS. Booster B1090 completed its 15th flight and returned to Landing Zone 1 at Cape Canaveral approximately seven and a half minutes after liftoff, with sonic boom advisories issued for nine Florida counties ahead of the successful touchdown. The two CHORUS satellites — advanced high-resolution SAR spacecraft capable of imaging the Earth through cloud cover and darkness — are targeted for deployment at 51 and 70 minutes after liftoff into their target orbit, where they will complement the legacy Radarsat-2 spacecraft to form a three-node commercial SAR constellation that MDA plans to bring into commercial operations in early 2027. Friday's flight was the 126th Falcon 9 mission of 2026, extending the rocket's record-setting annual flight rate and continuing a cadence that has seen a Falcon 9 or Falcon Heavy lift off on average every three days this year.",
+        sourceUrl: "https://www.space.com/space-exploration/launches-spacecraft/spacex-launches-4-earth-observing-radar-satellites-and-1-mystery-spacecraft-to-orbit-from-florida-video",
+        timestamp: "2026-12-04T12:55:00Z"
+      },
+      {
+        agency: "SpaceX",
+        category: "National Security Space",
+        headline: "SpaceX Launches NROL-132 Classified NRO Falcon 9 From Vandenberg at 12:02 p.m. PT — 21-Flight Veteran Booster and Of Course I Still Love You Droneship on Station for 16th NRO Proliferated Constellation Mission of 2026",
+        body: "SpaceX conducted its second launch of the day on Friday, December 4, sending the NROL-132 classified National Reconnaissance Office payload to orbit aboard a Falcon 9 from Space Launch Complex 4E at Vandenberg Space Force Base, with a three-hour window opening at 12:02 p.m. Pacific Time and the first-stage booster assigned to the mission flying its 21st flight before recovering on the Of Course I Still Love You droneship positioned in the Pacific Ocean. The NROL-132 mission carries an undisclosed payload consistent with the NRO's rapidly expanding proliferated low-Earth-orbit reconnaissance architecture, a constellation of networked smaller imaging and signals-intelligence satellites that has grown substantially since 2024 under a strategy replacing legacy large individual spacecraft; the mission marks the 16th NRO proliferated launch of 2026. Residents of Santa Barbara, San Luis Obispo, and Ventura counties were advised to expect potential sonic booms during booster reentry and landing, depending on atmospheric conditions on the day. SpaceX's next scheduled West Coast mission is NROL-53 from Vandenberg, currently listed no earlier than December 10.",
+        sourceUrl: "https://hyperlocalloop.com/falcon-9-launch-of-classified-nrol-132-mission-set-for-friday-from-vandenberg/",
+        timestamp: "2026-12-04T20:02:00Z"
+      },
+      {
+        agency: "NASA",
+        category: "Space Science",
+        headline: "Nancy Grace Roman Space Telescope Three Days From First-Images Reveal at AGU San Francisco — 300-Megapixel Wide Field Instrument Commissioning Complete as Science Community Receives Embargoed Preview Access Protocols for Monday's 3:30 p.m. ET Livestream",
+        body: "With the December 7 first-images livestream from the American Geophysical Union Annual Meeting in San Francisco now just three days away, NASA's Nancy Grace Roman Space Telescope mission confirmed Friday that all commissioning milestones are on track, with the Wide Field Instrument's 300-megapixel detector array performing within specification and focal-plane temperatures stabilised at their design values following the telescope's August 30 Falcon Heavy launch to the Sun–Earth L2 Lagrange point. Media registered with AGU will receive embargoed preview materials at noon Eastern on December 7, with the public broadcast and simultaneous posting on the Roman website scheduled for 3:30 p.m. Eastern, preceded by a fireside chat featuring NASA Administrator Jared Isaacman at 2:45 p.m. The reveal will showcase science-quality imaging from Roman's fully aligned optics configuration — a significant step beyond September's intentionally defocused engineering test frames — and will preview the telescope's unprecedented ability to survey wide fields of the sky at Hubble-class resolution, covering approximately 100 times Hubble's field of view per exposure. Full primary-science survey operations, including the flagship multi-year dark energy and exoplanet-census programmes, are scheduled to begin on January 1, 2027, making the December 7 release the last major milestone before Roman formally opens for science.",
+        sourceUrl: "https://science.nasa.gov/astrophysics/programs/cosmic-origins/community/romans-first-images-to-be-revealed/",
+        timestamp: "2026-12-04T17:00:00Z"
+      },
+      {
+        agency: "ESA",
+        category: "Space Science",
+        headline: "ESA's Gaia Data Release 4 Releases 400-Terabyte All-Sky Catalogue of 2.8 Billion Stars, Thousands of Exoplanet Candidates and 23 Dormant Black Holes — Largest Milky Way Survey in History Covers 1.5 Trillion Observations From 2014 to 2020",
+        body: "ESA's Gaia spacecraft data release DR4, published earlier this week and drawing extensive analysis coverage on Friday, represents the most comprehensive survey of the Milky Way ever assembled: a 400-terabyte archive of approximately 1.5 trillion individual observations spanning six years from July 2014 to January 2020, cataloguing the positions, distances, proper motions, and physical properties of 2.8 billion stars and other celestial objects across the full sky including the Magellanic Clouds. Among the most significant scientific discoveries embedded in the release are 23 newly confirmed dormant stellar-mass black holes — compact objects in binary systems that are no longer accreting material and are therefore invisible to X-ray telescopes — along with candidate detections of thousands of temperate gas-giant exoplanets whose gravitational tugs on their host stars were resolved by Gaia's microarcsecond astrometry. The dataset enables a range of science from galactic archaeology and stellar populations to the mapping of dark matter's gravitational influence on the Milky Way disc, and astronomers expect Gaia DR4 to generate hundreds of peer-reviewed publications over the coming years, as has been the pattern with the previous three major releases. Data Release 5, covering the full Gaia mission to its end, is not expected before 2030, making DR4 the definitive Gaia reference catalogue for at least the next four years.",
+        sourceUrl: "https://newslantern.com/news/26656/2026-12-04/esa-releases-gaia-dr4-the-most-detailed-map-of-2-8-billion-stars-in",
+        timestamp: "2026-12-04T10:00:00Z"
+      },
+      {
+        agency: "ISRO",
+        category: "Launch Vehicle",
+        headline: "ISRO Clears PSLV-C63 for December Return-to-Flight After Two Successive Failures — Failure Review Committee Signs Off on Root-Cause Corrective Actions as Agency Targets Restoration of Workhorse Rocket's Reliability Ahead of 2027 Gaganyaan Human Spaceflight Programme",
+        body: "India's space agency ISRO has cleared its Polar Satellite Launch Vehicle for a return-to-flight mission scheduled this month, following a failure review committee sign-off on corrective actions stemming from two consecutive PSLV failures that raised concerns about the workhorse rocket's production and quality-assurance processes, according to a December 1 Business Today report citing agency sources. The two failures — which had placed ISRO significantly behind its 17-launch target for the financial year ending March 2027 — prompted an internal review of the manufacturing chain at Hindustan Aeronautics Limited and Larsen & Toubro, the primary propulsion and structural suppliers, with investigators identifying process-control deviations in fourth-stage solid-motor fabrication as a contributing factor. Restoring PSLV reliability is considered critical for India's broader space ambitions: the rocket is slated to support multiple commercial rideshare missions, an Earth observation constellation deployment, and logistics precursor flights ahead of the first crewed Gaganyaan orbital test, now targeted for February 2027. ISRO's small satellite launcher SSLV is also preparing a December launch with the PARIKSHIT technology demonstration satellite, as the agency works to diversify its launch vehicle portfolio and narrow its dependence on PSLV for small and medium payloads.",
+        sourceUrl: "https://www.businesstoday.in/india/story/isro-to-launch-pslv-next-month-after-two-successive-failures-says-report-570469-2026-12-01",
+        timestamp: "2026-12-04T08:00:00Z"
+      }
+    ]
+  },
+
   "2026-12-03": {
     date: "December 3, 2026",
     stories: [
