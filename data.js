@@ -68,6 +68,52 @@ const AGENCIES = [
 
 const DIGESTS = {
 
+  "2026-12-05": {
+    date: "December 5, 2026",
+    stories: [
+      {
+        agency: "CNSA",
+        category: "Space Science",
+        headline: "China's Tianwen-2 Probe Completes First Sampling Operation on Near-Earth Asteroid Kamo'oalewa at 11:59 a.m. Beijing Time — Spacecraft Hovers 30 Meters Above 2016 HO3, Matches Rotation Before Contacting Surface as Mission Targets 100-Gram Sample Return to Earth in 2027",
+        body: "China's National Space Administration confirmed that the Tianwen-2 spacecraft successfully performed its first sampling operation on asteroid 469219 Kamo'oalewa (2016 HO3) on Saturday, December 5, 2026, with the probe hovering approximately 30 meters above the asteroid's surface, matching its rotation, and making contact with the designated sampling zone at 11:59 a.m. Beijing time. The mission, launched in May 2025 and arriving at Kamo'oalewa in June 2026, is targeting collection of at least 100 grams of regolith from the near-Earth asteroid — believed to be a fragment of the Moon ejected by an ancient impact — before beginning its return journey to Earth in April 2027. CNSA indicated that additional sampling operations and scientific exploration are planned over the coming months, subject to spacecraft safety assessments. If successful, Tianwen-2 will deliver China's first extraterrestrial sample from beyond Earth-Moon space, a landmark in planetary science ahead of the probe's planned comet encounter with 311P/PanSTARRS in 2035.",
+        sourceUrl: "https://english.www.gov.cn/news/202612/05/content_WS6b13e000c6d00ca5f9a0ec50.html",
+        timestamp: "2026-12-05T03:59:00Z"
+      },
+      {
+        agency: "SpaceX",
+        category: "National Security Space",
+        headline: "SpaceX Launches NROL-132 NRO Falcon 9 From Vandenberg at 11:48 a.m. PT After Friday Delay — 21-Flight-Veteran Booster Recovers on Of Course I Still Love You Droneship in Pacific as Classified Proliferated Reconnaissance Constellation Continues Expansion",
+        body: "SpaceX successfully launched the NROL-132 classified National Reconnaissance Office payload to orbit aboard a Falcon 9 rocket from Space Launch Complex 4 East at Vandenberg Space Force Base on Saturday, December 5, 2026, with liftoff during a three-hour window opening at 11:48 a.m. Pacific Time following a one-day delay from the original Friday attempt. The Falcon 9 first-stage booster completed its 21st flight before recovering on the Of Course I Still Love You droneship in the Pacific Ocean, continuing SpaceX's high booster-reuse cadence across commercial and national security missions. NROL-132 carries a payload consistent with the NRO's rapidly expanding proliferated low-Earth-orbit reconnaissance architecture — a constellation of networked smaller imaging and signals-intelligence satellites replacing legacy large spacecraft, a strategy that has seen the constellation grow substantially since 2024. Residents of Santa Barbara, San Luis Obispo, and Ventura counties were advised to expect potential sonic booms during booster reentry and landing depending on atmospheric conditions.",
+        sourceUrl: "https://nextspaceflight.com/launches/details/8476/",
+        timestamp: "2026-12-05T19:48:00Z"
+      },
+      {
+        agency: "ESA",
+        category: "Human Spaceflight",
+        headline: "ESA Seeks Ministerial Approval for €100 Million European Crew Vehicle Study Programme Ahead of December 15 Rome Meeting — Agency Targets Operational Astronaut-Launch Capability by 2036 as Post-ISS Crewed Access Gap Drives Push for European Independence",
+        body: "ESA's exploration directorate is seeking ministerial approval at the upcoming December 15 meeting in Rome to redirect approximately €100 million already within the agency's existing budget toward feasibility studies and early technology development for a first-ever European crew vehicle, targeting operational capability to launch European astronauts from European soil by 2036. ESA exploration director Daniel Neuenschwander indicated the Rome meeting would not add new money — rather, it would provide political authorisation to repurpose existing allocations — with a full programme decision and dedicated funding commitment expected at a later ministerial in 2028. The agency estimates the complete European crew vehicle programme would cost approximately €10 billion over a decade, requiring sustained commitment from its 22 member states as ISS retirement around 2030 threatens to leave Europe without independent crewed access to low Earth orbit. The same ministerial will address approximately €100 million for a robotic lunar lander partnership and €60 million for additional Orion service module contributions, while removing Gateway and Mars Sample Return from ESA's near-term exploration portfolio.",
+        sourceUrl: "https://orbital-wire.com/agency-program-news/esa-seeks-ministerial-approval-european-human-spaceflight/",
+        timestamp: "2026-12-05T10:00:00Z"
+      },
+      {
+        agency: "Blue Origin",
+        category: "Launch Vehicle",
+        headline: "Blue Origin Pushes New Glenn Return to Flight to January 2027 as Cape Canaveral LC-36 Launchpad Rebuilding Continues After May Explosion — Delay Extends Operational Gap Even as Amazon Secures Landmark 120-Launch Kuiper Megadeal With the Company",
+        body: "Blue Origin has officially moved the New Glenn rocket's return-to-flight date to January 2027, extending a schedule slip first announced in November after extensive launchpad damage sustained during a hot-fire test explosion at Launch Complex 36 at Cape Canaveral Space Force Station in May 2026 required repairs that could not be completed within the original December target. The delay comes as commercial pressure on New Glenn mounts significantly: Space.com reported on December 3 that Amazon has booked a landmark 120-launch agreement for its Project Kuiper broadband satellite constellation — a megadeal dwarfing the original 12-flight Kuiper contract and representing the largest single customer commitment in New Glenn's history. No specific January launch date has been publicly confirmed, and the next flight is expected to carry Amazon Kuiper or Blue Ring orbit-transfer spacecraft. The company's ability to execute a high flight rate in 2027 remains closely watched, as New Glenn must demonstrate sustained reliability to meet the demands of the expanded Amazon agreement and ramp toward the 12-or-more annual launches Blue Origin has targeted.",
+        sourceUrl: "https://newspaceeconomy.ca/2026/11/07/blue-origin-delays-new-glenn-return-to-flight-until-january-2027/",
+        timestamp: "2026-12-05T16:00:00Z"
+      },
+      {
+        agency: "NASA",
+        category: "Space Science",
+        headline: "Nancy Grace Roman Space Telescope Two Days From Historic December 7 First-Images Livestream at AGU San Francisco — All Commissioning Calibrations Complete as Science Community Prepares for 3:30 p.m. ET Reveal of 300-Megapixel Wide-Field Survey Capability at Hubble Resolution",
+        body: "With the December 7 first-images reveal now two days away, NASA's Nancy Grace Roman Space Telescope mission confirmed on Saturday that all commissioning milestones are on track for the 3:30 p.m. Eastern broadcast from the Moscone Center at the American Geophysical Union Annual Meeting in San Francisco, with the Wide Field Instrument's 300-megapixel detector array having completed all focal-plane calibration sequences within specification. Embargoed media preview materials are scheduled for noon Eastern on December 7, prior to the public livestream featuring NASA Administrator Jared Isaacman in a fireside chat moderated by science journalist Alex Witze. The reveal represents the final major milestone before Roman transitions to full primary-science survey operations on January 1, 2027 — one of the most compressed commissioning-to-science timelines in flagship astrophysics mission history since the telescope's August 30 Falcon Heavy launch to the Sun–Earth L2 Lagrange point. Roman's primary science programme will survey approximately 2 billion galaxies for dark energy signatures and conduct the most sensitive exoplanet-census survey in history through gravitational microlensing observations toward the galactic bulge.",
+        sourceUrl: "https://science.nasa.gov/astrophysics/programs/cosmic-origins/community/romans-first-images-to-be-revealed/",
+        timestamp: "2026-12-05T17:00:00Z"
+      }
+    ]
+  },
+
   "2026-12-04": {
     date: "December 4, 2026",
     stories: [
