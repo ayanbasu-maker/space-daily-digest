@@ -68,6 +68,52 @@ const AGENCIES = [
 
 const DIGESTS = {
 
+  "2026-12-06": {
+    date: "December 6, 2026",
+    stories: [
+      {
+        agency: "SpaceX",
+        category: "Commercial Space",
+        headline: "SpaceX Targets December 6 for OneWeb Launch 21 Mission From Vandenberg — Falcon 9 to Deploy First 32 Airbus-Built Satellites in Eutelsat's 669-Spacecraft OneWeb Constellation Renewal Programme, Opening Fleet Replacement Campaign That Will Run Through 2028",
+        body: "SpaceX is targeting Sunday, December 6, 2026 at 7:54 a.m. Pacific Time for the OneWeb Launch 21 mission from Vandenberg Space Force Base, carrying the first 32 Airbus-built satellites of Eutelsat's major OneWeb fleet renewal programme, with a backup opportunity on Monday, December 7 at 7:50 a.m. PT should weather or technical conditions delay the primary attempt. The mission marks the opening of an ambitious constellation replacement campaign: Eutelsat plans to eventually replace all 648 original first-generation OneWeb satellites with an advanced second generation of 669 upgraded spacecraft offering improved throughput, longevity, and coverage, with the renewal programme contracted across multiple Falcon 9 flights through 2028. The reused first-stage booster will complete its ninth flight before returning to Landing Zone 4 at Vandenberg, maintaining the rapid booster reuse cadence that has characterised SpaceX's commercial LEO constellation launch business in 2026. For Eutelsat, restoring and expanding the OneWeb constellation is strategically critical as the company competes in an increasingly crowded low-Earth-orbit broadband market against SpaceX's Starlink and Amazon's Project Kuiper, which completed its first commercial subscriber launches in October 2026.",
+        sourceUrl: "https://www.spacex.com/launches/oneweblaunch21",
+        timestamp: "2026-12-06T15:54:00Z"
+      },
+      {
+        agency: "NASA",
+        category: "Space Science",
+        headline: "Nancy Grace Roman Space Telescope One Day From Historic First-Images Reveal at AGU San Francisco — Media Embargo Opens Tomorrow at Noon ET as NASA Administrator Isaacman Prepares for 2:45 p.m. Fireside Chat Ahead of 3:30 p.m. Public Livestream of 300-Megapixel Wide-Field Science Images",
+        body: "With Monday's first-images reveal now just one day away, NASA's Nancy Grace Roman Space Telescope mission confirmed Sunday that all final briefing and media credentialing preparations are on track for the December 7 event at the American Geophysical Union Annual Meeting at Moscone Center in San Francisco, where registered media will receive embargoed access to preview materials at noon Eastern ahead of the 3:30 p.m. ET public livestream. NASA Administrator Jared Isaacman will participate in a fireside chat at 2:45 p.m. ET moderated by science journalist Alex Witze, followed by the simultaneous broadcast and web posting of Roman's first fully commissioned science images from its Wide Field Instrument — a 300-megapixel detector array covering a field of view approximately 100 times larger than Hubble's at comparable resolution. The images are expected to showcase Roman's unprecedented wide-field survey capability, previewing its ability to image large swaths of sky in a single pointing, the core capability underpinning its flagship dark energy survey and gravitational-microlensing exoplanet census. Roman will officially transition to primary science operations on January 1, 2027, making the December 7 release the last major public milestone before the telescope begins its multi-year science programme following its August 30 Falcon Heavy launch to the Sun–Earth L2 Lagrange point.",
+        sourceUrl: "https://www.nasa.gov/news-release/nasa-invites-media-public-to-view-roman-telescopes-first-images/",
+        timestamp: "2026-12-06T17:00:00Z"
+      },
+      {
+        agency: "ESA",
+        category: "Space Science",
+        headline: "BepiColombo Three Days From Historic Mercury Orbiter Separation as ESA-JAXA Mission Prepares for December 9 Release of Two Independent Science Spacecraft — First Dual-Orbiter Campaign at Mercury to Begin Science Operations April 2027 After 8-Year Journey and Six Planet Flybys",
+        body: "With the planned separation of the Mercury Planetary Orbiter and Mercury Magnetospheric Orbiter now three days away, ESA and JAXA mission controllers are conducting final checks on the BepiColombo composite spacecraft ahead of the December 9 separation event in Germany and December 10 in Japan, which will transition the mission from cruise configuration to independent dual-spacecraft science operations for the first time. BepiColombo achieved Mercury orbit insertion on November 21, 2026, in a 37-minute engine burn starting at 18:24 UTC, though a software glitch caused the burn to end slightly early, placing the spacecraft in a 75-hour orbit rather than the planned 58-hour orbit — a discrepancy ESA confirmed does not affect the planned separation timeline or the Mercury Planetary Orbiter's ability to reach its target science orbit. The separation will make BepiColombo the first mission to operate two spacecraft simultaneously in Mercury orbit, enabling coordinated measurements of the planet's magnetic field, exosphere, surface composition and interior from complementary vantage points — a campaign only possible with the dual-spacecraft architecture. Full science operations are expected to begin in April 2027 following the orbiters' gradual drift into their respective science orbits, with the mission designed to operate for at least one Mercury year (88 days) and potentially into 2028.",
+        sourceUrl: "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+        timestamp: "2026-12-06T12:00:00Z"
+      },
+      {
+        agency: "NASA",
+        category: "Human Spaceflight",
+        headline: "NASA and Italian Space Agency to Present Artemis Moon Base Cooperation Progress at Italian Space Day Washington Event December 8 — Isaacman and ASI to Outline Italian Habitat Module Role as Italy's $5 Billion Commitment Secures Lunar Surface Seats for Italian Astronauts",
+        body: "NASA has announced that Administrator Jared Isaacman and Italian Ambassador Marco Peronaci will deliver opening remarks at Italian Space Day at the Italian Embassy in Washington on Monday, December 8, with NASA's Moon Base program manager Carlos García-Galán and Italian Space Agency officials scheduled to give a joint briefing at noon ET on progress toward Italy's contribution to the Artemis lunar surface habitat programme. Italy and NASA signed a Statement of Intent on March 31, 2026, covering Italian design and construction of pressurised habitation modules for the planned permanent lunar base, in exchange for guaranteed crew seats for Italian astronauts on future Artemis surface missions — a deal contingent on Italy's commitment of more than $5 billion to the programme over the coming decade. The Washington event follows NASA's strategic pivot away from the Gateway lunar-orbit station toward a more direct lunar surface base programme, a realignment that Isaacman has pursued since taking office and that has drawn in a growing coalition of international partners including Italy, Japan, Canada and Australia. No new programmatic agreements are expected to be announced at the Italian Space Day event, with Monday's session focused on conveying joint progress to the press and diplomatic community ahead of Artemis's planned first surface landing in 2028.",
+        sourceUrl: "https://econotimes.com/NASA-Italy-to-Discuss-Moon-Base-Plans-at-Dec-8-Washington-Event-1783422",
+        timestamp: "2026-12-06T09:00:00Z"
+      },
+      {
+        agency: "ISRO",
+        category: "Launch Vehicle",
+        headline: "ISRO Targets December for SSLV's First Commercial Flight With PARIKSHIT Technology Demonstration Satellite as Agency Closes Out 2026 — PSLV Return-to-Flight After Two Successive Failures Slips to January 2027 as Quality-Assurance Review Extends",
+        body: "India's space agency is preparing to close out 2026 with the first commercial flight of its Small Satellite Launch Vehicle, carrying the PARIKSHIT technology demonstration spacecraft in what would be SSLV's debut operational mission for a paying customer after two development flights demonstrated the rocket's capability for rapid-turnaround small satellite deployment at a fraction of PSLV's cost. ISRO's workhorse Polar Satellite Launch Vehicle is now expected to return to flight in January 2027, after the failure review committee's corrective-action process — which identified process-control deviations in fourth-stage solid-motor fabrication at Hindustan Aeronautics Limited as a contributing factor in the two 2026 failures — required more time than originally scheduled for validation. The PSLV timeline slip is significant for ISRO's broader programme: the rocket is slated for multiple commercial rideshare missions, an Earth observation constellation deployment, and logistics precursor flights ahead of the first crewed Gaganyaan orbital test, now targeted for February 2027 following years of delays. ISRO Chairman V. Narayanan has emphasised that the agency's expanded launch-vehicle portfolio — encompassing SSLV for sub-500 kilogram payloads, PSLV for medium-class missions, and LVM3 for heavy GTO and international commercial contracts — provides resilience against individual vehicle groundings, with SSLV's potential December commercial debut demonstrating the new launcher's operational readiness.",
+        sourceUrl: "https://www.newsminimalist.com/articles/isro-targets-december-for-sslvs-first-commercial-flight-to-close-2026-3b80bd89",
+        timestamp: "2026-12-06T08:00:00Z"
+      }
+    ]
+  },
+
   "2026-12-05": {
     date: "December 5, 2026",
     stories: [
