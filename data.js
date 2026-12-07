@@ -68,6 +68,52 @@ const AGENCIES = [
 
 const DIGESTS = {
 
+  "2026-12-07": {
+    date: "December 7, 2026",
+    stories: [
+      {
+        agency: "NASA",
+        category: "Space Science",
+        headline: "NASA Releases First Full-Resolution Science Images From Nancy Grace Roman Space Telescope at AGU San Francisco — 300-Megapixel Wide-Field Views Showcase Unprecedented Survey Capability as Telescope Prepares to Begin Multi-Year Dark Energy and Exoplanet Science Programme in January 2027",
+        body: "NASA unveiled the first full-resolution science images from the Nancy Grace Roman Space Telescope at the American Geophysical Union Annual Meeting in San Francisco on Monday, December 7, with a public livestream beginning at 3:30 p.m. ET and Administrator Jared Isaacman participating in a fireside chat ahead of the reveal. The images, captured by the telescope's 300-megapixel Wide Field Instrument, demonstrate Roman's core capability of surveying sky areas more than 100 times larger than Hubble can capture in a single pointing — the basis for the flagship dark energy programme and gravitational-microlensing exoplanet census that will occupy the observatory for the next several years. Roman, launched on a Falcon Heavy rocket on August 30, 2026, to the Sun–Earth L2 Lagrange point, will transition to full science operations on January 1, 2027, making today's release the final major public milestone before the telescope begins its survey programme. NASA also invited the public to adopt a pixel from the first images as part of an outreach campaign highlighting Roman's unprecedented field of view.",
+        sourceUrl: "https://science.nasa.gov/mission/roman-space-telescope/",
+        timestamp: "2026-12-07T20:30:00Z"
+      },
+      {
+        agency: "SpaceX",
+        category: "Commercial Space",
+        headline: "SpaceX Successfully Launches OneWeb Launch 21 From Vandenberg on December 7 Backup Window at 7:50 a.m. PT — Falcon 9 Deploys First 32 Airbus-Built Eutelsat OneWeb Second-Generation Satellites Into Polar Orbit as 669-Spacecraft Fleet Renewal Campaign Opens",
+        body: "SpaceX successfully launched the OneWeb Launch 21 mission from Space Launch Complex 4 East at Vandenberg Space Force Base on Monday, December 7 at 7:50 a.m. Pacific Time, deploying the first 32 Airbus-built second-generation satellites for Eutelsat's OneWeb constellation renewal programme following a one-day delay from the original December 6 attempt. The mission opens a multi-year fleet replacement campaign in which Eutelsat plans to eventually replace all 648 original first-generation OneWeb satellites with a 669-spacecraft upgraded constellation offering improved throughput, longevity, and coverage, with renewal flights contracted across multiple Falcon 9 missions through 2028. The reused first-stage booster completed its ninth flight before returning to Landing Zone 4 at Vandenberg, maintaining the rapid booster turnaround cadence that characterises SpaceX's commercial LEO constellation launch operations. For Eutelsat, the opening of the renewal programme is a critical strategic milestone as the company competes in a crowded low-Earth-orbit broadband market against SpaceX's Starlink and Amazon's Project Kuiper.",
+        sourceUrl: "https://starlust.org/spacex-gears-up-to-launch-rival-onewebs-broadband-satellites-on-december-7-streaming-details-here/",
+        timestamp: "2026-12-07T15:50:00Z"
+      },
+      {
+        agency: "Blue Origin",
+        category: "Commercial Space",
+        headline: "Blue Origin Closes $10 Billion Outside Funding Round at $140 Billion Valuation — Coatue Leads Historic First External Investment as Jeff Bezos Ends 25-Year Streak of Sole Self-Funding to Accelerate New Glenn Launch Cadence",
+        body: "Blue Origin confirmed the closure of its first-ever outside funding round on December 7, raising more than $10 billion from external investors led by Coatue Management, with Bezos contributing an additional $2 billion, valuing the company at approximately $140 billion post-money in what CNBC described as an oversubscribed round. The capital infusion ends Bezos's 25-year tradition of personally funding Blue Origin and will be deployed primarily to accelerate the New Glenn medium-to-heavy launch vehicle's production and launch cadence, which the company has targeted at twelve or more flights in 2026 following a setback when a New Glenn vehicle was destroyed during ground testing in late May. The valuation reflects strong market confidence in Blue Origin's expanding launch manifest, which includes Amazon's Project Kuiper broadband constellation — with Amazon securing 120 additional New Glenn launches last week — as well as national security launch contracts and NASA's Human Landing System lunar lander. The funding round positions Blue Origin to compete more directly with SpaceX across commercial, government, and deep-space markets as the new space economy continues to scale.",
+        sourceUrl: "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
+        timestamp: "2026-12-07T14:00:00Z"
+      },
+      {
+        agency: "ESA",
+        category: "Space Science",
+        headline: "BepiColombo Enters Final 48-Hour Countdown to Historic December 9 Dual-Orbiter Separation at Mercury — ESA and JAXA Teams Complete Last System Checks Before Mercury Planetary Orbiter and Mercury Magnetospheric Orbiter Begin Independent Science Configurations",
+        body: "ESA and JAXA mission controllers confirmed Monday that final pre-separation system checks are on track for BepiColombo's December 9 dual-orbiter separation event, which will transition the mission from cruise configuration to independent simultaneous operations of the Mercury Planetary Orbiter and Mercury Magnetospheric Orbiter — the first time two spacecraft have operated independently in Mercury orbit. BepiColombo achieved Mercury orbit insertion on November 21, 2026, in a 37-minute engine burn starting at 18:24 UTC, though a minor software anomaly placed the spacecraft in a 75-hour orbit rather than the planned 58-hour orbit, a discrepancy ESA confirmed does not affect the separation timeline or science mission. Following separation, the two orbiters will gradually drift to their respective science orbits over several months, with full coordinated science operations expected from April 2027, enabling complementary measurements of Mercury's magnetic field, exosphere, surface composition, and interior from dual vantage points. The separation will make BepiColombo the first mission to operate two spacecraft simultaneously around Mercury, completing an eight-year, six-flyby journey that began with its October 2018 launch.",
+        sourceUrl: "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+        timestamp: "2026-12-07T10:00:00Z"
+      },
+      {
+        agency: "ISRO",
+        category: "Navigation Systems",
+        headline: "ISRO Declares NVS-03 Fully Operational in NavIC Navigation Network — India's Indigenous Positioning System Restored to Four-Satellite Minimum Constellation After Critical Capability Gap Lasting Most of 2026",
+        body: "The Indian Space Research Organisation formally declared the NVS-03 navigation satellite fully operational within the NavIC (Navigation with Indian Constellation) network following the successful completion of all in-orbit testing, restoring India's indigenous satellite navigation system to its four-spacecraft minimum viable configuration for standalone positioning after a critical capability gap that persisted through most of 2026. NavIC had fallen below the threshold needed for independent operation following the degradation of aging satellites in the constellation, leaving India's defence, maritime, aviation, and civil navigation users dependent on a hybrid NavIC-GPS fallback arrangement; NVS-03's operationalisation ends that dependency. The satellite, launched by GSLV-F18 from Sriharikota on October 30, 2026, carries an Indian atomic clock and transmits on L1, L5, and S-band navigation signals, with the L1 frequency addition expanding NavIC's compatibility with a broader range of commercial receivers. ISRO has described NVS-03's operationalisation as the first step in a planned NavIC modernisation programme that will eventually expand the constellation to seven or more satellites with higher accuracy and dual-frequency civilian services.",
+        sourceUrl: "https://www.business-standard.com/india-news/isro-navic-positioning-services-restored-nvs-03-operational-126120400285_1.html",
+        timestamp: "2026-12-07T08:00:00Z"
+      }
+    ]
+  },
+
   "2026-12-06": {
     date: "December 6, 2026",
     stories: [
