@@ -68,6 +68,60 @@ const AGENCIES = [
 
 const DIGESTS = {
 
+  "2026-12-08": {
+    date: "December 8, 2026",
+    stories: [
+      {
+        agency: "NASA",
+        category: "Human Spaceflight",
+        headline: "NASA Administrator Isaacman and Italian Space Agency Officials Headline Italian Space Day Washington Briefing on Moon Base Progress — Artemis III Crew Including ESA's Luca Parmitano Joins Afternoon Panel as Italy's Habitat Module Role and $5 Billion Commitment Takes Centre Stage",
+        body: "NASA Administrator Jared Isaacman and Italian Space Agency Special Commissioner Mario Cospito opened Italian Space Day at the Italian Embassy in Washington on December 8, with Moon Base programme manager Carlos García-Galán delivering a noon briefing alongside ASI counterparts on progress toward Italy's contribution of pressurised habitat modules for the planned permanent lunar surface outpost. The event featured a 12:30 p.m. media question-and-answer session with Isaacman and Cospito, followed by an afternoon panel at 4:15 p.m. that included Artemis III crew members — among them ESA astronaut Luca Parmitano, who was selected to the Artemis III surface crew in June 2026. Italy signed a Statement of Intent with NASA on March 31, 2026, committing more than $5 billion over the coming decade to design and construct habitat modules for the Moon Base in exchange for guaranteed crew seats for Italian astronauts on future lunar surface missions. The Washington event came one week before ESA's December 15 Intermediate Ministerial Meeting in Rome, where European ministers are expected to authorise preparatory funding for a broader European crew vehicle programme, with the Moon Base partnership underlining Italy's growing strategic ambition in human deep-space exploration.",
+        sourceUrl: "https://spacepolicyonline.com/events/nasa-and-italy-update-moon-base-plans-dec-8-2026-dc/",
+        timestamp: "2026-12-08T17:30:00Z"
+      },
+      {
+        agency: "ESA",
+        category: "Space Science",
+        headline: "BepiColombo Enters Final 24-Hour Countdown to Historic December 9–10 Dual-Orbiter Separation at Mercury — ESA and JAXA Complete All Pre-Separation Checks as Mercury Planetary Orbiter and Mercury Magnetospheric Orbiter Prepare to Become First Two Spacecraft Ever to Operate Independently in Mercury Orbit",
+        body: "ESA and JAXA mission controllers completed all pre-separation system checks on December 8 and confirmed the BepiColombo composite spacecraft is in final configuration ahead of the planned separation of the Mercury Planetary Orbiter and Mercury Magnetospheric Orbiter during the night of December 9–10, 2026, which will make BepiColombo the first mission to operate two independent spacecraft simultaneously in Mercury orbit. BepiColombo achieved orbit insertion on November 21, 2026, in a 37-minute engine burn, though a software anomaly placed the craft in a 75-hour orbit rather than the planned 58-hour orbit — a discrepancy ESA confirmed does not affect the separation timeline or the MPO's ability to drift to its final science orbit, which is expected to be reached on March 10, 2027. Following separation, ESA will briefly lose contact with the Mercury Planetary Orbiter as it reconfigures; mission controllers in Darmstadt plan to confirm status after 4 a.m. on December 10 and will hold a media briefing the same day. Full coordinated science operations from both orbiters — covering Mercury's magnetic field, exosphere, surface composition, and interior from dual vantage points — are scheduled to begin in April 2027, completing an eight-year journey that included nine gravity-assist flybys since the mission's October 2018 launch.",
+        sourceUrl: "https://cosmicherald.com/article/bepicolombo-mpo-mio-orbiters-separate-mercury-december-2026",
+        timestamp: "2026-12-08T12:00:00Z"
+      },
+      {
+        agency: "CNSA",
+        category: "Space Science",
+        headline: "China Confirms Tianwen-2 Successfully Collected First Surface Samples From Asteroid Kamo'oalewa on December 5 — CNSA Post-Sampling Analysis Validates Technique on Smallest Body Ever Sampled as Probe Prepares for Additional Collection Runs Before April 2027 Earth-Return Departure",
+        body: "China's National Space Administration confirmed on December 8 that post-sampling analysis of the Tianwen-2 spacecraft's December 5 contact with asteroid 469219 Kamo'oalewa (2016 HO3) validated the successful collection of regolith using the probe's flexible sampling head, marking the first time any nation has collected surface material from so small a near-Earth asteroid — making Kamo'oalewa the smallest solar system body ever sampled by a spacecraft. CNSA engineers conducted remote diagnostics to confirm sample collection was achieved before announcing the results, with the agency indicating that at least one additional sampling run is planned in the coming months to increase the total collected mass toward the mission's target of 100 grams. Tianwen-2, which arrived at Kamo'oalewa in June or July 2026 after launching in May 2025, will remain in close proximity to the asteroid until April 2027, when the return cruise begins; the spacecraft's sample capsule is expected to arrive back at Earth in late 2027. The mission carries additional scientific significance because Kamo'oalewa is believed to be a fragment of the Moon ejected by an ancient impact, meaning the returned samples could provide new insights into the history of the Earth-Moon system before Tianwen-2 continues on its long-term trajectory toward a comet encounter with 311P/PanSTARRS in 2035.",
+        sourceUrl: "https://spacenews.com/tianwen-2-collects-first-samples-from-tiny-asteroid-kamooalewa/",
+        timestamp: "2026-12-08T06:00:00Z"
+      },
+      {
+        agency: "Blue Origin",
+        category: "Launch Vehicle",
+        headline: "Blue Origin CEO Dave Limp Confirms New Glenn's Second Stage Still Requires Mississippi Static Fire Before Florida Stack — January 2027 Return-to-Flight Target Firm as Pad Rebuilding and Engine Valve Corrective Actions Near Completion at Cape Canaveral LC-36",
+        body: "Blue Origin CEO Dave Limp issued a staff and partner update on December 8 reaffirming the January 2027 target for New Glenn's return to flight following the May 28, 2026, explosion during a hot-fire test at Launch Complex 36 at Cape Canaveral Space Force Station, which was traced to an oxygen valve on one of the rocket's BE-4 engines and caused extensive pad damage that was compounded by severe summer weather. Limp confirmed that the first stage is flight-ready, but the second stage still requires a static fire test at Blue Origin's Stennis Space Center facility in Mississippi before it can be shipped to Florida and stacked for the return-to-flight mission, which is expected to carry Amazon Project Kuiper broadband satellites. The confirmation comes days after Blue Origin closed a landmark $10 billion external funding round led by Coatue Management at a $140 billion valuation — the company's first outside investment after 25 years of sole self-funding by Jeff Bezos — which will accelerate production and help Blue Origin deliver on a recently announced 120-launch expansion to its Kuiper contract with Amazon. The January schedule makes it essentially certain that New Glenn will not reach the 12-or-more annual launches Blue Origin targeted for 2026, though the company maintains the expanded pad and second-stage testing infrastructure will enable a significantly higher cadence once return-to-flight is achieved.",
+        sourceUrl: "https://ca.news.yahoo.com/blue-origins-glenn-wont-fly-162245996.html",
+        timestamp: "2026-12-08T14:00:00Z"
+      },
+      {
+        agency: "ESA",
+        category: "Human Spaceflight",
+        headline: "Europe's €10 Billion Question: ESA Member States Arrive in Rome One Week Out From December 15 Ministerial That Will Decide Whether to Authorise Preparatory Funding for Continent's First Independent Crew Vehicle Since Hermes Was Cancelled in 1992",
+        body: "With ESA's Intermediate Ministerial Meeting in Rome now one week away, European space ministers and officials are converging around a proposed decision to authorise approximately €100–280 million in preparatory funding — drawn from existing programme envelopes rather than new contributions — to begin feasibility studies and early technology development for a first-ever European crewed spacecraft, targeting operational capability by 2036. ESA Director General Josef Aschbacher has described the full programme cost as approximately €1 billion per year over a decade, with a binding funding commitment not expected until the next full Ministerial Council in 2028, meaning the December 15 vote would authorise preparatory work rather than a funded programme. The push for a European crew vehicle is driven by ISS retirement around 2030 and the resulting risk that ESA member states would be left with no independent path to put European astronauts in orbit, a gap that has become increasingly visible as geopolitical tensions complicate reliance on Russian Soyuz vehicles and commercial American providers. The Rome ministerial agenda also includes a robotic lunar lander partnership proposal and additional Orion service module contributions, while removing Gateway and Mars Sample Return from ESA's near-term exploration portfolio in a significant strategic reprioritisation.",
+        sourceUrl: "https://www.euronews.com/next/2026/10/26/europe-weighs-10bn-plan-to-launch-its-own-astronauts-ahead-of-rome-space-summit",
+        timestamp: "2026-12-08T09:00:00Z"
+      },
+      {
+        agency: "SpaceX",
+        category: "National Security Space",
+        headline: "SpaceX Confirms NROL-53 National Reconnaissance Office Mission From Vandenberg With Launch Window Opening 6:01 a.m. PST December 10 — Back-to-Back NRO Falcon 9 Flights Continue Rapid Expansion of Classified Proliferated Reconnaissance Constellation Five Days After NROL-132",
+        body: "SpaceX confirmed December 8 that the NROL-53 classified National Reconnaissance Office mission is targeting a launch window opening at 6:01 a.m. Pacific Standard Time on Wednesday, December 10, from Space Launch Complex 4 East at Vandenberg Space Force Base — the second NRO Falcon 9 mission in just five days following the successful NROL-132 launch on December 5. The rapid cadence between national security missions underscores the pace at which the NRO is expanding its proliferated low-Earth-orbit reconnaissance architecture, a constellation of networked smaller imaging and signals-intelligence satellites that is replacing legacy large spacecraft and has seen substantial growth through 2026 on a heavily scheduled Falcon 9 manifest. The December 10 launch would be the 129th Falcon 9 mission of 2026 and would mark SpaceX's 15th orbital launch of December, sustaining a tempo that has dominated global launch activity throughout the year. As with NROL-132, the payload and mission details remain classified; residents along the California coast from Santa Barbara to Ventura counties may experience sonic booms during first-stage booster reentry and landing.",
+        sourceUrl: "https://www.spacelaunchschedule.com/",
+        timestamp: "2026-12-08T16:00:00Z"
+      }
+    ]
+  },
+
   "2026-12-07": {
     date: "December 7, 2026",
     stories: [
