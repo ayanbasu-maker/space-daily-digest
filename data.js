@@ -68,6 +68,52 @@ const AGENCIES = [
 
 const DIGESTS = {
 
+  "2026-12-09": {
+    date: "December 9, 2026",
+    stories: [
+      {
+        agency: "ESA",
+        category: "Space Science",
+        headline: "BepiColombo Go/No-Go Decision Set for 21:17 CET Tonight as ESA and JAXA Prepare to Separate Mercury Planetary Orbiter and Mio in Historic First — Dual-Spacecraft Mercury Mission Enters Final Hours Before Overnight Split That Will Open New Era of Coordinated Planetary Science",
+        body: "ESA mission controllers at the European Space Operations Centre in Darmstadt will issue a formal go/no-go decision at 21:17 CET on December 9, 2026, for the planned separation of the Mercury Planetary Orbiter (MPO) and JAXA's Mio (Mercury Magnetospheric Orbiter), which would make BepiColombo the first mission ever to operate two independent spacecraft simultaneously in orbit around Mercury. The separation sequence, if authorised, begins in the late hours of December 9 and continues into the early hours of December 10; ESA expects to confirm MPO's status after the spacecraft reconfigures its antenna, with a media briefing scheduled for 10:00 CET on December 10 to relay results. After separation, a further milestone is planned for December 16 when the MOSIF sunshield is released from MPO, completing the final major hardware separation before both orbiters begin drifting to their individual science orbits. Full coordinated science operations from MPO and Mio — covering Mercury's magnetic field, exosphere, surface geology, and interior simultaneously from two vantage points — are targeted for April 2027, eight years after BepiColombo's October 2018 launch and after nine planetary gravity-assist flybys.",
+        sourceUrl: "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
+        timestamp: "2026-12-09T20:17:00Z"
+      },
+      {
+        agency: "Blue Origin",
+        category: "Launch Vehicle",
+        headline: "Blue Origin Confirms New Glenn Second Stage Shipped to Florida After Successful December 4 Stennis Hotfire — BE-3U Engine Acceptance Test Clears Final Major Hurdle Before Cape Canaveral Stacking as January 2027 Return-to-Flight Remains on Schedule",
+        body: "Blue Origin confirmed on December 9 that the New Glenn second stage (GS2) is being transferred from NASA's Stennis Space Center in Mississippi to Cape Canaveral Space Force Station in Florida following the successful completion of its first hotfire acceptance test on December 4, in which both BE-3U engines ignited on the B-2 position of the Thad Cochran Test Stand and met all pre-defined test objectives. The December 4 hotfire was the final major qualification step required before the stage could be integrated with the flight-ready first stage at Launch Complex 36, with Blue Origin stating it has one additional upper stage already at Stennis, one in transit, and eleven more in production — a supply chain build-up aimed at supporting the company's expanded 120-launch Amazon Project Kuiper contract. CEO Dave Limp confirmed in a December 8 update that the January 2027 return-to-flight target remains firm following the May 28, 2026, explosion during a hot-fire test at LC-36 that was traced to an oxygen valve on a BE-4 engine, caused extensive pad damage, and prevented New Glenn from reaching its 2026 launch cadence target of twelve or more flights. Blue Origin closed a landmark $10 billion external funding round led by Coatue Management at a $140 billion valuation in the days preceding the Stennis hotfire, its first outside investment after 25 years of sole Jeff Bezos self-funding, with proceeds earmarked in part for accelerating production and pad restoration at Cape Canaveral.",
+        sourceUrl: "https://newspaceeconomy.ca/2026/12/05/new-glenn-first-upper-stage-hotfire-stennis/",
+        timestamp: "2026-12-09T16:00:00Z"
+      },
+      {
+        agency: "SpaceX",
+        category: "National Security Space",
+        headline: "SpaceX NROL-53 Falcon 9 Enters Final Countdown for December 10 Dawn Launch From Vandenberg — NRO's Second Classified Mission in Five Days Sustains Rapid Cadence of Proliferated Reconnaissance Constellation Expansion",
+        body: "SpaceX's Falcon 9 Block 5 booster is configured for a launch attempt from Space Launch Complex 4 East at Vandenberg Space Force Base on December 10, 2026, at approximately 13:50 UTC (5:50 a.m. PST), with a window extending to 15:53 UTC for the NROL-53 classified National Reconnaissance Office mission — the second NRO Falcon 9 flight in five days following NROL-132 on December 5. The mission is suspected to carry a next-generation radar imaging satellite into a retrograde orbit, consistent with the NRO's accelerating programme to build a proliferated low-Earth-orbit reconnaissance architecture of networked smaller spacecraft replacing the legacy of large single platforms. NROL-53 would be SpaceX's 129th orbital launch of 2026 and its 15th mission of December alone, sustaining a launch tempo that has dominated global activity throughout the year; the first stage booster is configured for a return-to-launch-site landing, and residents from Santa Barbara to Ventura County may experience sonic booms during booster reentry. Official payload and mission details remain classified per NRO standard practice.",
+        sourceUrl: "https://www.spacelaunchschedule.com/launch/falcon-9-block-5-nrol-53",
+        timestamp: "2026-12-09T18:00:00Z"
+      },
+      {
+        agency: "CNSA",
+        category: "Human Spaceflight",
+        headline: "Shenzhou-24 Crew Settles Into Tiangong Operational Routine as Pakistani Astronaut Muhammad Zeeshan Ali Becomes First Foreign National to Live Aboard China's Space Station — Shenzhou-23 Crew Prepares Return After Record-Duration Mission",
+        body: "The Shenzhou-24 crew — which includes Pakistani astronaut Muhammad Zeeshan Ali, the first citizen of a foreign nation to reside aboard China's Tiangong space station — is now fully operational following the in-orbit handover ceremony with the Shenzhou-23 crew completed on November 28, 2026, and the official transfer of station command on December 4. Ali, who flew to Tiangong under a bilateral agreement between China and Pakistan's national space agency SUPARCO, is scheduled to return to Earth alongside Shenzhou-23 commander Zhang Zhiyuan and crewmate Li Jiaying, as the Shenzhou-23 crew wraps up what had been targeted as a record year-long mission following their May 24, 2026 launch. The incoming Shenzhou-24 crew's primary science programme includes materials processing experiments, life sciences research, and technology demonstrations aligned with CMSA's roadmap toward expanded international participation in Tiangong operations ahead of the Chinese space station's planned operational horizon through the late 2030s. China's space station programme has seen growing international interest since ISS retirement planning accelerated, with ESA member states and several developing-space-programme nations holding discussions with CMSA about future researcher berths.",
+        sourceUrl: "https://en.people.cn/n3/2026/1129/c90000-20524151.html",
+        timestamp: "2026-12-09T08:00:00Z"
+      },
+      {
+        agency: "NASA",
+        category: "Robotic Exploration",
+        headline: "NASA JPL Reports Perseverance Rover Completed First Fully AI-Planned Drive on Mars — Autonomous Science Capability Milestone Clears Path for Faster Sampling Campaigns as Rover Enters Sixth Year on Jezero Crater",
+        body: "NASA's Jet Propulsion Laboratory reported that the Perseverance Mars rover successfully completed its first drive on the Martian surface that was entirely planned by an AI system without direct ground-team route selection, marking a significant step toward increasing the rover's autonomous science capability and reducing the turnaround time between Earth-commanded sol plans. The achievement builds on Perseverance's existing AutoNav hazard-avoidance technology by moving upstream in the planning process — the AI system analysed orbital and rover-mast imagery to identify scientifically interesting waypoints and generate a drivable path, which the rover then executed. JPL scientists noted that autonomous drive planning could substantially compress the daily science loop, since the current cycle requires Earth operators to review imagery and uplink commands across a communication delay that varies from 3 to 22 minutes depending on orbital geometry. The milestone comes as Perseverance approaches its sixth year on Mars — having landed on February 18, 2021 — and continues collecting drill-core samples from the ancient delta deposits of Jezero Crater for eventual return to Earth on the Mars Sample Return campaign.",
+        sourceUrl: "https://www.nasa.gov/centers-and-facilities/jpl/nasas-perseverance-rover-completes-first-ai-planned-drive-on-mars/",
+        timestamp: "2026-12-09T14:00:00Z"
+      }
+    ]
+  },
+
   "2026-12-08": {
     date: "December 8, 2026",
     stories: [
