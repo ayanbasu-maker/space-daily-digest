@@ -68,6 +68,44 @@ const AGENCIES = [
 
 const DIGESTS = {
 
+  "2026-12-10": {
+    date: "December 10, 2026",
+    stories: [
+      {
+        agency: "ESA",
+        category: "Space Science",
+        headline: "BepiColombo Orbiters Successfully Separate at Mercury and Transmit First Independent Images — Historic Dual-Spacecraft Split Confirmed After Overnight Sequence, Marking First Time Two Spacecraft Have Operated Independently in Mercury Orbit",
+        body: "ESA and JAXA confirmed early on December 10 that the two spacecraft of the BepiColombo mission — the Mercury Planetary Orbiter (MPO) and JAXA's Mercury Magnetospheric Orbiter (Mio) — successfully separated in orbit around Mercury overnight, transmitting their first independent images and completing the most complex orbital separation operation in the mission's eight-year history. The separation, which involved disconnecting power and data links, cutting a retention wire, and using a spring mechanism to push Mio away from MPO, makes BepiColombo the first mission ever to operate two independent spacecraft simultaneously in Mercury orbit. ESA mission controllers at the European Space Operations Centre in Darmstadt confirmed contact with both orbiters separately following the split, with a media briefing held at 10:00 CET to present the results. The next major milestone is scheduled for December 16, when MPO will eject the MOSIF sunshield that protected Mio during cruise, after which both spacecraft will gradually drift toward their respective science orbits over several months ahead of coordinated science operations beginning in April 2027.",
+        sourceUrl: "https://kvia.com/cnn-other/2026/12/10/bepicolombo-orbiters-successfully-separate-and-share-first-image-after-bumpy-arrival-around-mercury/",
+        timestamp: "2026-12-10T10:00:00Z"
+      },
+      {
+        agency: "NASA",
+        category: "Robotic Exploration",
+        headline: "NASA Officially Ends Mars Odyssey Mission After Record-Setting 25-Year Run — Reaction Wheel Failures and Fuel Depletion Force Retirement of the Longest-Operating Spacecraft in Mars History",
+        body: "NASA officially ended the Mars Odyssey mission on December 7, 2026, with the agency's announcement drawing widespread coverage on December 10 marking the close of a mission that far exceeded its original 2.5-year design life to become the longest-operating spacecraft in Martian history. The spacecraft, launched in April 2001, fell victim to a progressive series of reaction wheel failures that left it unable to maintain stable orientation, compounded by critically low propellant reserves that engineers estimated could sustain only another day or two of controlled operations. Mars Odyssey accumulated more time in Mars orbit than any other spacecraft, mapping the planet's surface mineralogy, detecting subsurface water ice at the poles, and providing crucial data relay support for surface rovers including Spirit, Opportunity, Curiosity, and Perseverance over its 25-year career. With Odyssey's retirement, NASA now operates a single active Mars orbiter — the Mars Reconnaissance Orbiter, which arrived at the Red Planet in 2006 — and the Perseverance rover on the surface, as the agency evaluates the communications relay capacity gap ahead of future crewed Mars missions.",
+        sourceUrl: "https://www.sciencetimes.com/articles/63031/20261210/nasa-shuts-down-mars-odyssey-orbiter-mission-after-25-years-exploring-red-planet.htm",
+        timestamp: "2026-12-10T14:00:00Z"
+      },
+      {
+        agency: "SpaceX",
+        category: "National Security Space",
+        headline: "SpaceX Successfully Launches NROL-53 Classified NRO Mission From Vandenberg — Falcon 9 Completes Third NRO Flight in Eight Days as Proliferated Reconnaissance Constellation Expansion Continues at Record Pace in December",
+        body: "SpaceX successfully launched the NROL-53 classified National Reconnaissance Office mission from Space Launch Complex 4 East at Vandenberg Space Force Base on December 10 during a window opening at 6:00 a.m. Pacific Standard Time, completing the third NRO Falcon 9 mission of December and the second in just five days following NROL-132 on December 5. The rapid cadence of classified launches underscores the pace at which the NRO is expanding its proliferated low-Earth-orbit reconnaissance architecture, a constellation of networked smaller spacecraft replacing the legacy of large, single-platform satellites that have dominated American intelligence surveillance for decades. NROL-53 marks SpaceX's 129th orbital launch of 2026 and its 15th mission of December, sustaining a tempo that has dominated global launch activity throughout the year; the first-stage booster landed at Landing Zone 4 at Vandenberg following the ascent. Residents along the California coast from Santa Barbara to Ventura counties reported sonic booms during first-stage booster reentry, consistent with return-to-launch-site landing trajectories from SLC-4E.",
+        sourceUrl: "https://nextspaceflight.com/launches/details/8477/",
+        timestamp: "2026-12-10T14:00:00Z"
+      },
+      {
+        agency: "Blue Origin",
+        category: "Launch Vehicle",
+        headline: "Blue Origin CEO Dave Limp Leads Media Tour of LC-36 Rebuild Showing 2,600 Workers and Dozens of Cranes at Cape Canaveral — Return-to-Flight Infrastructure on Track as First and Second Stage Modules Return to Tower Ahead of January 2027 New Glenn Launch",
+        body: "Blue Origin CEO Dave Limp walked reporters through Launch Complex 36A at Cape Canaveral Space Force Station on December 10, revealing that the pad reconstruction effort following the May 28, 2026, New Glenn explosion has at its peak employed 2,600 workers across two 12-hour shifts — 1,400 on days and 1,200 overnight — with dozens of cranes operating simultaneously to restore the complex. The tour showed the first and second structural modules returned to the launch tower and being stacked into position, with the company adopting a redesigned vertical concept of operations and pad architecture to support the current 7×2 New Glenn configuration, following a root-cause analysis that traced the explosion to an oxygen valve on a BE-4 engine. Blue Origin separately confirmed that the second stage completed its first hotfire acceptance test at NASA's Stennis Space Center on December 4 and is being transported to Florida for integration with the flight-ready first stage ahead of the January 2027 return-to-flight mission, expected to carry Amazon Project Kuiper broadband satellites into orbit. A new, larger LC-36B pad capable of supporting the future 9×4 New Glenn variant is also planned for construction once the return-to-flight launch from the rebuilt LC-36A is complete.",
+        sourceUrl: "https://keeptrack.space/space-brief/space-brief-2026-12-10",
+        timestamp: "2026-12-10T16:00:00Z"
+      }
+    ]
+  },
+
   "2026-12-09": {
     date: "December 9, 2026",
     stories: [
