@@ -68,6 +68,52 @@ const AGENCIES = [
 
 const DIGESTS = {
 
+  "2026-12-11": {
+    date: "December 11, 2026",
+    stories: [
+      {
+        agency: "NASA",
+        category: "Deep Space",
+        headline: "Voyager 1 Resumes Engineering Data Transmission After 27-Day Silence — Engineers Reset Flight Data Subsystem and Correct Misconfigured State Vectors to Restore Contact With Humanity's Most Distant Spacecraft",
+        body: "NASA confirmed on December 11 that Voyager 1 has resumed sending engineering data to Earth following a 27-day communication blackout that began November 14, after engineers at JPL diagnosed a fault in the spacecraft's flight data subsystem and corrected a set of misconfigured state vectors that had caused the probe to stop packaging its data for transmission. The spacecraft's carrier signal had remained detectable throughout the outage via the Deep Space Network's Canberra antenna, confirming Voyager 1 was still operational but unable to transmit usable telemetry, with the fix transmitted across the 24.6-billion-kilometre signal delay that now separates Voyager 1 from Earth. Engineers are holding the spacecraft in an operational mode without returning science data while they carry out a full health assessment, and CNN reported that the probe's troubles are not fully resolved with additional diagnostics ongoing. Voyager 1, launched in September 1977, is the only human-made object to have entered interstellar space and continues to operate 47 years after launch, though mission planners note that aging hardware and dwindling power reserves make each recovery operation increasingly complex.",
+        sourceUrl: "https://localnews8.com/cnn-other/2026/12/11/voyager-1-is-sending-data-again-but-its-troubles-are-not-over/",
+        timestamp: "2026-12-11T08:00:00Z"
+      },
+      {
+        agency: "SpaceX",
+        category: "National Security Space",
+        headline: "SpaceX Successfully Launches NROL-53 Classified NRO Falcon 9 Mission From Vandenberg After Wednesday Scrub — Booster B1097 Completes 15th Flight and Lands at LZ-4 as NRO Retrograde Reconnaissance Constellation Expansion Continues",
+        body: "SpaceX successfully launched the NROL-53 classified National Reconnaissance Office mission from Space Launch Complex 4 East at Vandenberg Space Force Base on December 11 during a window opening at 6:00 a.m. PST, one day after Wednesday morning's countdown was halted in its final minute when a wayward vessel entered the maritime keep-out zone, forcing a 24-hour stand-down. The mission, suspected to carry a next-generation radar imaging satellite into a rarely used retrograde orbit, saw Falcon 9 booster B1097 complete its 15th flight and return to Landing Zone 4 at Vandenberg following stage separation. NROL-53 represents SpaceX's latest contribution to the NRO's accelerating programme to build a proliferated low-Earth-orbit reconnaissance architecture of networked smaller spacecraft, with December 2026 tracking to include at least three NRO missions following NROL-132 on December 5. Official payload and mission details remain classified per NRO standard practice, though the retrograde trajectory is consistent with Earth-imaging passes over high-latitude targets.",
+        sourceUrl: "https://www.spacex.com/launches/nrol53",
+        timestamp: "2026-12-11T14:00:00Z"
+      },
+      {
+        agency: "NASA",
+        category: "Space Science",
+        headline: "Nancy Grace Roman Space Telescope Inaugural Images Prompt Global Science Community Response — Billion-Pixel Carina Nebula View and First Coronagraph Light Hailed as Harbingers of New Era in Wide-Field Infrared Astronomy",
+        body: "Coverage of the seven inaugural images released by NASA's Nancy Grace Roman Space Telescope at the American Geophysical Union meeting on December 7 is generating widespread response from the global astronomy community on December 11, with researchers highlighting the instrument's unique combination of wide-field coverage and Hubble-class resolution as a transformative capability for survey science. The release included a billion-pixel view of the Carina Nebula Complex, a 10-billion-pixel mosaic of the Milky Way's galactic core, a deep-field image of galaxy cluster Abell 3128 revealing tens of thousands of background galaxies, and a historic coronagraph demonstration that suppressed more than 99.9999 percent of a bright star's light. NASA Astrophysics Director Nicky Fox described the coronagraph result as \"the first milestone for the Habitable Worlds Observatory,\" underscoring how Roman's technology demonstrations carry implications beyond the telescope's own science programme. The telescope launched on August 30, 2026, and is expected to begin formal survey science operations in coming weeks after completing commissioning phases.",
+        sourceUrl: "https://spaceflightnow.com/2026/12/07/first-images-from-nasas-roman-telescope-capture-unprecedented-detail-of-the-cosmos/",
+        timestamp: "2026-12-11T12:00:00Z"
+      },
+      {
+        agency: "ESA",
+        category: "Space Science",
+        headline: "BepiColombo Teams Analyse First Independent Datasets From MPO and Mio — MOSIF Sunshield Ejection Targeted for December 16 as Both Mercury Orbiters Enter Science Instrument Commissioning Phase",
+        body: "ESA and JAXA science teams are analysing the first independent datasets from the Mercury Planetary Orbiter and Mio following their confirmed separation in the early hours of December 10, with instrument teams across both agencies beginning commissioning of science payloads now that each spacecraft can point independently of the other. The next major hardware milestone is the ejection of the MOSIF sunshield — the thermal cover that protected Mio during the eight-year cruise from Earth to Mercury — targeted for December 16 and completing the final structural separation in the BepiColombo stack. ESA confirmed that both orbiters are healthy and communicating normally, and that the slight orbital discrepancy from November's insertion burn placing MPO in a 75-hour rather than planned 58-hour orbit does not affect the science programme timeline. Full coordinated science operations from both orbiters are targeted for April 2027, when MPO and Mio will reach their respective low-altitude science orbits and begin simultaneous measurements of Mercury's magnetic field, exosphere, and surface geology from dual vantage points.",
+        sourceUrl: "https://kvia.com/cnn-other/2026/12/10/bepicolombo-orbiters-successfully-separate-and-share-first-image-after-bumpy-arrival-around-mercury/",
+        timestamp: "2026-12-11T10:00:00Z"
+      },
+      {
+        agency: "ISRO",
+        category: "Human Spaceflight",
+        headline: "ISRO Racing to Meet Tight Gaganyaan G1 and PSLV-N1 Launch Timelines as Third-Stage Test Delays Compress Remaining Schedule — Agency Eyes Late-December Window While February 2027 Contingency Under Internal Discussion",
+        body: "ISRO officials acknowledged on December 11 that meeting the year-end timeline for the Gaganyaan G1 uncrewed test flight and the PSLV-N1 mission simultaneously represents a significant scheduling challenge, following minor anomalies detected during November's PS3 third-stage solid motor static test that required additional simulation and validation work. ISRO Chairman V. Narayanan maintained publicly that neither mission is officially delayed, while separate reporting indicates that internal planning teams have circulated a February 2027 contingency timeline in case remaining qualification milestones cannot be completed before year end. Gaganyaan G1 will carry Vyommitra, ISRO's half-humanoid robot astronaut, on an orbital demonstration ahead of the first crewed mission originally targeted for the first quarter of 2027 but now contingent on G1's success. The uncrewed test has already slipped from December 2024 and December 2025 targets, and analysts note that a December 2026 launch would still represent a significant milestone for India's nascent human spaceflight programme.",
+        sourceUrl: "https://www.indiandefensenews.in/2026/12/isro-racing-to-meet-tight-timelines-for.html",
+        timestamp: "2026-12-11T06:00:00Z"
+      }
+    ]
+  },
+
   "2026-12-10": {
     date: "December 10, 2026",
     stories: [
