@@ -68,6 +68,60 @@ const AGENCIES = [
 
 const DIGESTS = {
 
+  "2026-12-12": {
+    date: "December 12, 2026",
+    stories: [
+      {
+        agency: "NASA",
+        category: "Space Policy",
+        headline: "National Academies Report on NASA Goddard Triggers Congressional Response — 137-Page NASEM Study Finds 40% Workforce Reduction Created Long-Term Mission Safety Risks, With 120th Congress Set to Take Up Goddard Recovery Funding in January",
+        body: "Congressional Democrats and science policy organisations continue to respond on December 12 to the National Academies of Sciences, Engineering, and Medicine report released on December 4, which found that workforce reductions and campus consolidation at NASA's Goddard Space Flight Center during 2025–2026 have weakened the centre's scientific and technical capabilities and elevated risks across future NASA missions. The 137-page study, commissioned by Congress in January 2026, documented the departure of 841 civil servants and approximately 3,000 contractors from Goddard's Greenbelt campus, cutting the workforce by an estimated 40 percent, while research and development funding fell from roughly $25 million in 2024 to just $5 million in 2026 — levels the report characterises as insufficient to maintain institutional expertise across flagship missions and planetary science programmes. Ranking Democrat Rep. Zoe Lofgren called the findings confirmation of profound and long-term damage, and observers note that the institutional trust deficit catalogued by the report — in which a fear of reprisal spread through the workforce despite no documented cases — will take years of stable management to repair regardless of funding decisions. The 120th Congress convenes on January 3, 2027, where Goddard recovery appropriations and oversight hearings are widely expected to feature early in the session.",
+        sourceUrl: "https://futurism.com/space/congressional-report-nasa-austerity-trump-regime",
+        timestamp: "2026-12-12T10:00:00Z"
+      },
+      {
+        agency: "NASA",
+        category: "Deep Space",
+        headline: "Europa Clipper Earth Flyby Science Data Released — Nine Instruments Return Calibration Measurements Including Infrared Views of Earth's Night Side That Scientists Say Exceeded Pre-Encounter Expectations",
+        body: "NASA's Jet Propulsion Laboratory released calibration data and imagery from Europa Clipper's December 3 Earth gravity-assist flyby on December 9–12, with instrument teams reporting that all nine of the spacecraft's science instruments performed at or above expectations during the encounter, which saw the probe pass within 2,006 miles (3,228 kilometres) of Earth's surface at 3:14 p.m. EST. The E-THEMIS thermal imager captured infrared measurements of Earth's night side — data the science team describes as a revealed hidden face of the planet — which will be used to refine instrument calibration models before the spacecraft begins its 48 close flybys of Europa after arriving in the Jupiter system in 2030. The flyby served the dual purpose of providing a gravitational slingshot to accelerate the spacecraft toward Jupiter while giving the full payload its first simultaneous, end-to-end operational rehearsal in space; the encounter was especially valuable because the Europa UVS ultraviolet spectrograph and REASON ice-penetrating radar had not received full ground-based testing at operational distance before launch. Europa Clipper is now on its outbound Jupiter trajectory and operating nominally, with its next planetary encounter — a Jupiter orbit insertion — not scheduled until April 2030.",
+        sourceUrl: "https://www.sciencedaily.com/releases/2026/12/261209235641.htm",
+        timestamp: "2026-12-12T08:00:00Z"
+      },
+      {
+        agency: "Blue Origin",
+        category: "Launch Vehicle",
+        headline: "Blue Origin $10 Billion Fundraise Closes at $140 Billion Valuation as New Glenn Launchpad Rebuild Enters Final Activation Phase — Investors Include Nvidia, OpenAI and Major Wall Street Banks in Company's First-Ever External Capital Round",
+        body: "Blue Origin's first external funding round, announced Monday December 7, closed at more than $10 billion in new capital and valued the company above $140 billion — a landmark transaction that marks the first time Jeff Bezos's space company has accepted outside investment and that gives Blue Origin the financial runway to simultaneously rebuild New Glenn's exploded Launch Complex 36A and prosecute a $30-billion-plus commercial launch backlog. The investor syndicate, reported to include Nvidia, OpenAI, Coatue Management, and major Wall Street investment banks and venture firms, reflects the growing commercial and dual-use investor interest in infrastructure-grade launch capacity ahead of Amazon's Project Kuiper broadband constellation roll-out, for which Blue Origin holds a 120-launch contract beginning in 2029. Construction at LC-36A is in its final activation and qualification phase following major structural completion earlier in December, with the redesigned pad adopting a commercial-crane-lift concept of operations in place of the transporter-erector destroyed in the May 28 explosion; Blue Origin is targeting the second half of January 2027 for New Glenn's return-to-flight launch, though sources close to the programme suggest March as a more conservative estimate. The new capital will also fund construction of a larger LC-36B pad to support the future 9×2 New Glenn variant, while the company's BE-4 engine line continues producing at a rate of one engine every four days.",
+        sourceUrl: "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+        timestamp: "2026-12-12T14:00:00Z"
+      },
+      {
+        agency: "ISRO",
+        category: "Human Spaceflight",
+        headline: "Gaganyaan G1 Uncrewed Mission With Vyommitra Formally Slips to February 2027 — Third-Stage Qualification Issues and Integration Schedule Confirm What Internal Contingency Planning Had Flagged, Pushing India's First Crewed Flight Into Mid-2027",
+        body: "Indian media reported on December 12 that ISRO's Gaganyaan G1 uncrewed test flight, which was to carry the half-humanoid robot Vyommitra on a demonstration of the crew module and LVM3 launch vehicle before year end, has formally shifted to no earlier than February 2027 following the cumulative effect of third-stage solid motor qualification delays and final integration work that could not be completed within the December window. The mission, which had already missed December 2024 and December 2025 targets, is estimated at approximately 80 percent complete, with crew module life-support qualification and launch vehicle stack integration among the remaining milestones; ISRO officials have not issued a formal revised date but are no longer contesting reporting that February is the operative planning horizon. Industry observers note that the slip compresses the schedule for India's first crewed Gaganyaan flight, which had been targeted for the first quarter of 2027 contingent on a successful G1 outcome and which now faces a realistic debut no earlier than mid-2027. ISRO Chairman V. Narayanan has emphasised that safety certification will not be accelerated to meet political timelines, an approach that analysts note is consistent with the methodical pace the agency has maintained throughout the Gaganyaan programme's decade-long development.",
+        sourceUrl: "https://www.newsbytesapp.com/news/science/gaganyaan-s-first-uncrewed-launch-pushed-to-february-2027-report/story",
+        timestamp: "2026-12-12T06:00:00Z"
+      },
+      {
+        agency: "CNSA",
+        category: "Space Science",
+        headline: "China's Xuntian Space Telescope Completes Full Performance Simulation, Moves to Launch-Base Integration Ahead of Early 2027 Launch — 2.5-Metre Survey Telescope With 300× Hubble Field of View Will Co-Orbit With Tiangong",
+        body: "China's Xuntian space telescope — formally the Chinese Space Station Telescope (CSST) — has completed a full-system performance simulation test and is moving into launch-base integration at Wenchang Space Launch Center ahead of a targeted early 2027 launch on a Long March 5B rocket, according to reporting compiled on December 12 from Chinese state science media and Western space tracking organisations. The telescope, which carries a 2.5-metre primary mirror and a 2.5-billion-pixel camera covering a field of view more than 300 times wider than the Hubble Space Telescope at comparable resolution, will fly in a co-orbit with China's Tiangong space station to allow periodic crewed maintenance and instrument swaps — a design feature that Chinese space officials have described as giving Xuntian an operational longevity advantage over unserviced telescopes. The telescope's focal plane includes a wide-field imager, an integral field unit spectrograph, a coronagraph and a terahertz module, and its primary science programmes include a large-scale cosmological survey mapping dark matter and dark energy distribution, an exoplanet transit search, and a galactic-centre survey. Launch had repeatedly been delayed from earlier targets in 2024 and 2026, and the successful performance simulation represents the final major pre-shipment milestone; an official CNSA launch date is expected early in January 2027.",
+        sourceUrl: "https://www.primetimer.com/features/xuntian-space-telescope-moves-closer-to-2027-launch-after-full-performance-simulation",
+        timestamp: "2026-12-12T07:00:00Z"
+      },
+      {
+        agency: "ESA",
+        category: "Space Policy",
+        headline: "ESA and ISRO Sign Five-Year Cooperation Extension Through 2032, Adding Human Spaceflight and Lunar Exploration to Partnership — Agreement Builds on Decades of Joint Earth Observation and Science Collaboration as Both Agencies Expand Crewed Ambitions",
+        body: "The European Space Agency and the Indian Space Research Organisation signed a renewed and expanded cooperation agreement on December 12 extending their bilateral partnership by five years to January 8, 2032, with the updated framework adding human spaceflight, lunar exploration and planetary science to a collaboration that had previously centred on Earth observation, navigation and robotic science missions. The expanded mandate reflects the alignment of both agencies' near-term programmes: ESA is developing the European Service Module for NASA's Orion spacecraft and contributing to the Lunar Gateway, while ISRO's Gaganyaan programme is building India's first crewed orbital capability and the agency has signalled intent to participate in international lunar surface missions in the late 2020s. Practical near-term cooperation is expected to include cross-training for astronaut candidates, joint feasibility studies for a future Indian lunar lander with European instruments, and data-sharing from ISRO's Aditya-L1 solar observatory and ESA's Solar Orbiter, whose science objectives overlap. ESA Director General Josef Aschbacher said the renewed agreement positions Europe and India to collaborate on the most ambitious exploration objectives of the decade as both agencies move from robotic to crewed exploration programmes.",
+        sourceUrl: "https://www.esa.int/About_Us/Corporate_news/ESA_and_ISRO_extend_and_broaden_cooperation_agreement",
+        timestamp: "2026-12-12T09:00:00Z"
+      }
+    ]
+  },
+
   "2026-12-11": {
     date: "December 11, 2026",
     stories: [
