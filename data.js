@@ -68,6 +68,52 @@ const AGENCIES = [
 
 const DIGESTS = {
 
+  "2026-12-13": {
+    date: "December 13, 2026",
+    stories: [
+      {
+        agency: "SpaceX",
+        category: "National Security Space",
+        headline: "SpaceX Launches USSF-321 Classified U.S. Space Force Mission From Vandenberg — Falcon 9 Booster Completes Eighth Flight and Lands on Pacific Droneship as December National Security Launch Cadence Continues",
+        body: "SpaceX launched the USSF-321 classified U.S. Space Force mission from Space Launch Complex 4 East at Vandenberg Space Force Base on December 13 during a four-hour window opening at 4:11 p.m. Pacific Time, with the first-stage booster — completing its eighth flight after previous missions including NROL-179, SDA-T1TL-E, USSF-627, and three Starlink deployments — descending for a successful landing on the droneship Of Course I Still Love You stationed downrange in the Pacific Ocean. Residents of Santa Barbara, San Luis Obispo, and Ventura counties were notified in advance of potential sonic booms associated with the booster's reentry and landing. Full payload details remain classified per U.S. Space Force standard practice, with no official information released regarding the nature, orbit, or purpose of the spacecraft aboard the rocket. USSF-321 represents the latest mission in an accelerating December national-security launch calendar that has included multiple NRO and Space Force Falcon 9 flights in recent weeks, underscoring SpaceX's dominant position as the primary launch provider for U.S. government space assets.",
+        sourceUrl: "https://www.spacex.com/launches/ussf321",
+        timestamp: "2026-12-13T23:11:00Z"
+      },
+      {
+        agency: "NASA",
+        category: "Space Science",
+        headline: "NASA's Chandra X-ray Observatory Confirms Record-Breaking Pair of Supermassive Black Holes 570 Light-Years Apart — Deepened Observations Resolve MG B2016+112 as Two Distinct Heavily Obscured Black Holes in the Early Universe",
+        body: "NASA's Chandra X-ray Observatory has confirmed the most closely separated pair of supermassive black holes ever identified in the early universe, with expanded observations of the gravitationally lensed system MG B2016+112 showing two distinct X-ray sources separated by just 570 light-years when the universe was approximately two billion years old. A 2021 Chandra study had detected two X-ray brightness peaks within the system but could not rule out the possibility that the second source was a jet or emission feature from a single black hole; the new deeper observations found that the second object's X-ray luminosity and spectral properties can only be explained by a second supermassive black hole whose line of sight is heavily obscured by dense gas. Spectra obtained with the European Southern Observatory's Very Large Telescope indicate that each black hole likely exceeds ten million solar masses, and while the two are not yet gravitationally bound into a formal binary system, they represent the type of closely-spaced precursor system predicted to eventually merge and generate low-frequency gravitational waves. The result provides direct observational evidence for the class of early-universe black hole pairs expected to contribute to the gravitational wave background detected by pulsar timing arrays in recent years.",
+        sourceUrl: "https://phys.org/news/2026-12-chandra-black-hole-pair.html",
+        timestamp: "2026-12-13T14:00:00Z"
+      },
+      {
+        agency: "ESA",
+        category: "Space Policy",
+        headline: "ESA Ministers to Vote Monday on €260 Million Reallocation for Autonomous European Human Spaceflight — December 15 Rome Intermediate Ministerial to Decide Funding for Independent Crew Transport and Lunar Exploration With 2036 Target for Europeans on European Rockets",
+        body: "The European Space Agency's member states will convene in Rome on December 15 for an intermediate ministerial meeting to vote on a proposal to redirect €260 million from exploration programmes made redundant by recent U.S. policy decisions toward a new initiative aimed at establishing autonomous European human spaceflight capability by 2036. The funds would come from projects freed up by the scaled-back Lunar Gateway architecture, the cancellation of NASA's Mars Sample Return mission, and savings from the Rosalind Franklin Mars rover programme, with the proposed allocation split between €100 million for early crew-transport system studies, €100 million for a robotic lunar exploration mission, and €60 million for continued Orion service module production. Industry studies are expected to reference Ariane 6 as the baseline launch vehicle for near-term work, with the broader aim of maintaining competition between European launcher concepts and presenting a credible full programme proposal at the next full ESA ministerial meeting in 2028; the total cost of an independent European crewed spaceflight programme by 2036 is estimated at approximately nine billion euros. ESA Director General Josef Aschbacher has characterised the initiative as a first step toward ending European dependence on non-European rockets for human access to space.",
+        sourceUrl: "https://europeanspaceflight.com/esa-to-redirect-e260m-from-existing-programmes-to-fund-new-exploration-projects/",
+        timestamp: "2026-12-13T09:00:00Z"
+      },
+      {
+        agency: "ESA",
+        category: "Space Science",
+        headline: "BepiColombo MOSIF Sunshield Ejection Targeted for December 16 as Both Mercury Orbiters Enter Science Commissioning — ESA Confirms Mission on Track After Successful Mio Separation and Independent Transmissions From Each Spacecraft",
+        body: "ESA confirmed on December 13 that the Mercury Planetary Orbiter is on schedule to eject the MOSIF sunshield and interface structure on December 16, completing the final structural separation in the BepiColombo mission stack four days after Mio successfully detached from MPO overnight on December 9–10 and both spacecraft began transmitting independently. MOSIF, which protected JAXA's Mio spacecraft from intense solar radiation during the eight-year cruise from Earth, remains attached to MPO following Mio's departure and must be jettisoned before MPO can maneuver freely into its eventual science orbit; following ejection, MPO will spend approximately three months gradually lowering its orbit toward the final 480 × 1,500-kilometre science configuration targeted for April 2027. Both spacecraft are currently in good health with instrument teams at ESA and JAXA conducting science payload commissioning in preparation for full coordinated measurements of Mercury's magnetic field, exosphere, and surface geology from two simultaneous vantage points — a first in planetary exploration. The December 16 MOSIF ejection will mark the last major hardware event of BepiColombo's cruise phase before the mission's focus shifts entirely to science operations.",
+        sourceUrl: "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/bepicolombo-orbiters-to-separate-on-9-10-december",
+        timestamp: "2026-12-13T11:00:00Z"
+      },
+      {
+        agency: "NASA",
+        category: "Space Science",
+        headline: "2026 Geminid Meteor Shower Reaches Peak Overnight December 13–14 — Up to 120 Meteors Per Hour Possible Under Dark Skies as Annual Shower From Asteroid 3200 Phaethon Delivers Year's Most Reliable Celestial Display",
+        body: "The 2026 Geminid meteor shower reaches its annual peak overnight on December 13–14, with NASA and observing organisations projecting rates of 40 to 50 meteors per hour from suburban locations and up to 120 per hour under ideal dark-sky conditions, making the Geminids the most reliably productive meteor shower of the calendar year. The shower's radiant point in the constellation Gemini rises in the northeast after sunset and climbs overhead by midnight local time, with the predicted peak arriving at approximately 05:44 UTC on December 14; this year's display is favoured by a waxing crescent moon that sets several hours after sunset, leaving the overnight hours dark for optimal viewing across the Northern Hemisphere and portions of the Southern Hemisphere. Unlike most meteor showers, which originate from cometary debris, the Geminids are produced by particles shed by asteroid 3200 Phaethon — a rare rocky body that exhibits cometary behaviour near perihelion — making the shower of particular scientific interest for understanding the boundary between asteroid and comet classifications. NASA advises observers to allow 20–30 minutes for dark adaptation and to lie back facing the sky with Gemini in view, noting that the shower will remain active through December 17 even as rates decline from the overnight peak.",
+        sourceUrl: "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-geminid-meteor-shower/",
+        timestamp: "2026-12-13T06:00:00Z"
+      }
+    ]
+  },
+
   "2026-12-12": {
     date: "December 12, 2026",
     stories: [
