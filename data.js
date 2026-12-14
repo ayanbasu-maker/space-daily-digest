@@ -68,6 +68,52 @@ const AGENCIES = [
 
 const DIGESTS = {
 
+  "2026-12-14": {
+    date: "December 14, 2026",
+    stories: [
+      {
+        agency: "NASA",
+        category: "Deep Space",
+        headline: "NASA Targets December 28 Rollout of Artemis III SLS Short Stack for Tanking Test at Pad 39B — Core Stage and Twin Solid Rocket Boosters to Roll to Launch Complex 39B Without Orion for Cryogenic Propellant Loading and Hydrogen Leak Qualification With Media Accreditation Deadline December 15",
+        body: "NASA has targeted no earlier than December 28 to roll the Artemis III Space Launch System short stack — consisting of the core stage and two solid rocket boosters, but without the Orion spacecraft and interim cryogenic propulsion stage — from the Vehicle Assembly Building to Launch Pad 39B at Kennedy Space Center for a tanking test intended to certify redesigned hydrogen quick-disconnect hardware and exercise the pad's cryogenic propellant loading systems. The test will load the core stage's liquid oxygen and liquid hydrogen tanks and conduct a countdown sequence to T-minus 30 seconds, specifically validating modifications made following a hydrogen leak that plagued previous Artemis missions. NASA opened media accreditation for the tanking test on December 9 and set a December 15 deadline for applications from U.S.-based credentialed media, confirming the agency considers the schedule firm enough to begin public logistics planning even as an exact test date following the December 28 rollout has not been announced. The Artemis III mission — which will return U.S. astronauts to the lunar surface for the first time since Apollo 17 in 1972 — remains targeted for 2027, with the tanking test representing the final major qualification milestone before the full launch stack, including Orion and the ICPS, can be assembled and manifested for launch.",
+        sourceUrl: "https://orbital-wire.com/launch-mission-tracking/nasa-artemis-iii-tanking-test-media-accreditation/",
+        timestamp: "2026-12-14T14:00:00Z"
+      },
+      {
+        agency: "SpaceX",
+        category: "Launch Vehicle",
+        headline: "Starship Flight 16 Delayed to No Earlier Than December 20 After FAA Issues Revised NOTAM — Ship 43 and Booster 23 Target Third Consecutive Mechazilla Catch at Starbase as V3 Starlink Deployment Marks First Commercial Payload for Fully Reusable Starship Stack",
+        body: "SpaceX has pushed Starship Flight 16 from an earlier December 16 target to no earlier than December 20 following a revised FAA Notice to Airmen that replaced the Hawaii airspace reservation for the earlier date, with the new NOTAM indicating a Sunday, December 20 window for the 16th integrated flight test from Starbase in Boca Chica, Texas. Ship 43 and Booster 23, the vehicles assigned to Flight 16, completed a full static fire campaign by December 11, and SpaceX is working through final integration checks and engine inspection before stacking and securing FAA launch licensing. The primary payload for Flight 16 is a batch of Group 31-3 V3 Starlink broadband satellites, making it the first time Starship has deployed a commercial payload on its way to demonstrating the full operational architecture of the system; both vehicles are expected to attempt controlled landings back at the Starbase launch and catch tower following stage separation. If successful on December 20, Flight 16 would have come just 33 days after Flight 15 on November 17, representing SpaceX's most rapid Starship turnaround to date and a significant step toward the company's goal of weekly Starship flights by the end of 2027.",
+        sourceUrl: "https://starlust.org/spacex-starship-flight-16-delayed-faas-notice-to-airmen-hints-at-new-possible-launch-date/",
+        timestamp: "2026-12-14T10:00:00Z"
+      },
+      {
+        agency: "ESA",
+        category: "Space Policy",
+        headline: "ESA Member States and Canada Convene in Rome Monday for Historic Vote on Autonomous European Human Spaceflight by 2036 — €260 Million Reallocation from Defunct NASA Programmes Would Fund Initial Crewed Transport Studies and Lunar Exploration Ahead of Full €10 Billion Programme at 2028 Ministerial",
+        body: "Representatives of 23 ESA member states and Canada will gather in Rome on December 15 for an Intermediate Ministerial Meeting to vote on a proposal to redirect approximately €260 million from exploration programmes made redundant by recent changes to U.S. space policy toward the first phase of a European autonomous human spaceflight initiative targeting independent astronaut launches by 2036. The initial envelope, primarily sourced from funds freed by the scaled-back Lunar Gateway architecture, the cancellation of the NASA-ESA Mars Sample Return mission, and savings from the Rosalind Franklin Mars rover programme, would be split between €100 million for early crew-transport system studies and €100 million for a preparatory lunar exploration mission. A yes vote in Rome would not authorise the full programme — estimated at €10 billion over ten years — but would instead clear ESA to immediately commission the technical studies and competitive industrial activities needed to bring a credible programme proposal to the next full Ministerial Council in 2028, keeping European industry active on human spaceflight hardware during the planning gap. Public polling published by the European Space Policy Institute ahead of the meeting shows strong popular support in major ESA member states, though budget-constrained delegations including Germany and Italy have signalled they will scrutinise the €10 billion long-term cost estimate before committing in 2028.",
+        sourceUrl: "https://casrai.org/news/esa-intermediate-ministerial-rome-10-billion-human-spaceflight-2026",
+        timestamp: "2026-12-14T09:00:00Z"
+      },
+      {
+        agency: "CNSA",
+        category: "Deep Space",
+        headline: "China's Tianwen-2 Probe Confirms Successful Sample Collection From Near-Earth Asteroid Kamoʻoalewa — China Becomes Third Nation to Retrieve Asteroid Material as Spacecraft Begins Multi-Month Science Phase Before April 2027 Departure for Main-Belt Comet",
+        body: "China's National Space Administration confirmed that the Tianwen-2 asteroid probe successfully collected surface material from near-Earth asteroid Kamoʻoalewa — formally designated 2016 HO3 — on December 5, making China the third nation after Japan and the United States to retrieve samples from an asteroid and the first to sample a body suspected of being a captured lunar fragment. Kamoʻoalewa follows an orbit around the Sun that keeps it in the vicinity of Earth, and spectroscopic analysis conducted before the mission suggested its surface composition closely resembles that of lunar basalt, raising the possibility that the object may be a piece ejected from the Moon by a past impact; the returned samples are expected to allow geochemical analysis that could confirm or refute this hypothesis. Following the successful sample collection, Tianwen-2 will remain at Kamoʻoalewa for several additional months conducting close-proximity science observations before departing toward the main asteroid belt in April 2027; the probe carries a sample return capsule that will conduct a brief Earth flyby and deploy in November 2027, while the main spacecraft continues to its second target, the main-belt comet 311P/PANSTARRS. The mission represents a major step in China's planetary exploration programme, which aims to build systematic deep-space capability ahead of the Tianwen-3 Mars sample return mission currently in development.",
+        sourceUrl: "https://www.universetoday.com/articles/chinese-probe-collects-sample-from-rocky-asteroid-so-whats-next",
+        timestamp: "2026-12-14T08:00:00Z"
+      },
+      {
+        agency: "ISRO",
+        category: "Space Policy",
+        headline: "ISRO and Canadian Space Agency Sign Space Cooperation Letter of Intent During PM Modi's Canada Visit — New Framework Covers Gaganyaan Cross-Support, Quantum Communications, and Joint Earth Observation Data Sharing as India Accelerates International Partnership Strategy Ahead of 2027 Crewed Flight",
+        body: "The Indian Space Research Organisation and the Canadian Space Agency signed a letter of intent on space cooperation during Indian Prime Minister Narendra Modi's state visit to Canada, establishing a bilateral framework covering human spaceflight cross-support, quantum communications, joint Earth observation, and science data sharing that builds on a broader India-Canada technology cooperation agreement signed in March 2026. The letter of intent signals intent to advance practical cooperation including potential cross-training for Gaganyaan astronaut candidates alongside Canadian expertise developed through CSA's long involvement with NASA's astronaut programme, as well as collaborative use of ISRO's RISAT and EOS synthetic aperture radar satellites alongside Canadian RADARSAT Constellation Mission data. The agreement reflects ISRO's accelerating international partnership strategy, which has also included a five-year extended cooperation agreement with ESA signed December 12 and multiple bilateral accords in 2026 as the agency positions Gaganyaan's crewed debut in 2027 as a demonstration of India's readiness to engage as an equal partner in multilateral deep-space exploration. Both agencies noted particular interest in quantum key distribution experiments that could use optical ground terminals across a future joint low-Earth orbit demonstration mission.",
+        sourceUrl: "https://spaceq.ca/csa-isro-letter-of-intent-modi-visit/",
+        timestamp: "2026-12-14T12:00:00Z"
+      }
+    ]
+  },
+
   "2026-12-13": {
     date: "December 13, 2026",
     stories: [
