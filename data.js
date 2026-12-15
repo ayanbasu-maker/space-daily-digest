@@ -68,6 +68,52 @@ const AGENCIES = [
 
 const DIGESTS = {
 
+  "2026-12-15": {
+    date: "December 15, 2026",
+    stories: [
+      {
+        agency: "ESA",
+        category: "Space Policy",
+        headline: "ESA Member States Approve €260 Million First Phase of Autonomous European Human Spaceflight Programme at Rome Ministerial — December 15 Intermediate Meeting Clears Crewed Transport Studies and Lunar Exploration Ahead of Full €10 Billion Decision at 2028 Ministerial Council",
+        body: "European Space Agency member states and Canada convened in Rome on December 15 for an Intermediate Ministerial Meeting and approved a reallocation of approximately €260 million to begin the first phase of a European autonomous human spaceflight programme targeting independent crewed launches by 2036. The approved envelope — drawn from exploration budgets freed by the scaled-back Lunar Gateway architecture and the cancelled NASA-ESA Mars Sample Return mission — includes €100 million for early crewed spacecraft studies and €100 million for a preparatory lunar exploration mission, with €60 million for continued Orion service module production. Today's vote does not authorise the full programme, estimated at €10 billion over ten years, but clears ESA to commission the competitive industrial studies needed to bring a credible programme proposal to the next full Ministerial Council in 2028, keeping European industry active on human spaceflight hardware during the planning gap. ESA Director General Josef Aschbacher called the outcome a historic first step toward ending European dependence on non-European rockets for human access to space.",
+        sourceUrl: "https://orbital-wire.com/space-policy-history/esa-european-human-spaceflight-budget-rome/",
+        timestamp: "2026-12-15T14:00:00Z"
+      },
+      {
+        agency: "SpaceX",
+        category: "Launch Vehicle",
+        headline: "Super Heavy Booster 24 Arrives at Kennedy Space Center Gigabay Aboard Transport Barge — SpaceX Begins Historic First Florida Starship Launch Campaign Targeting Early 2027 Debut at Launch Complex 39A, Contingent on Successful Starship Flight 16 from Boca Chica",
+        body: "SpaceX's Super Heavy Booster 24 arrived at Kennedy Space Center's new Gigabay integration hangar on December 13 aboard the modified transport barge You'll Thank Me Later after sailing from Starbase in Boca Chica, Texas, marking the beginning of the first Starship launch campaign from Florida's historic Launch Complex 39A. The booster arrived without its 33 Raptor engines installed; SpaceX will conduct engine installation, fit checks, and pad qualification tests at KSC before proceeding toward a first Florida launch that Kennedy officials have described as possible as early as late January 2027. The Florida campaign is tightly gated by Flight 16 from Boca Chica, targeted for December 20, which must successfully demonstrate the dual Mechazilla booster-and-ship catch before SpaceX commits to the first Space Coast Starship mission — expected to deploy V3 Starlink broadband satellites that are too large for Falcon 9. Establishing a second operational Starship launch site in Florida would allow SpaceX to substantially increase annual launch cadence toward its stated goal of weekly Starship missions by the end of 2027.",
+        sourceUrl: "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
+        timestamp: "2026-12-15T08:00:00Z"
+      },
+      {
+        agency: "NASA",
+        category: "Space Policy",
+        headline: "Planetary Society Endorses Bipartisan NASA Reauthorization Act of 2026 as House-Senate Conference Finalises $25.3 Billion FY2027 Target — H.R. 7273 Revives Mars Sample Return, Extends ISS to 2030, and Provides Long-Term Artemis Policy Framework With Floor Votes Expected Before 119th Congress Adjournment",
+        body: "The Planetary Society formally endorsed H.R. 7273, the NASA Reauthorization Act of 2026, as the bipartisan, bicameral conference agreement between the House Science, Space, and Technology Committee and the Senate Commerce, Science, and Transportation Committee was released December 8, authorising approximately $25.3 billion for NASA in fiscal year 2027 — a 2.5 percent increase above the prior year. Most significantly, the bill revives the Mars Sample Return programme, which had been effectively cancelled after a 2024 independent review found costs ballooning to $11 billion and no clear launch date before 2040; the authorization includes policy direction and initial funding to restart competitive industrial studies for a redesigned, lower-cost MSR architecture. Additional provisions extend the International Space Station through at least 2030, establish policy on private astronaut missions, and direct NASA to maintain dual launch vehicle capability throughout the Artemis programme's operational phase. Congressional floor votes must occur before the 119th Congress adjourns in late December for the bill to reach the President's desk, and space policy advocates are pressing House and Senate leadership to schedule the votes during the remaining legislative days.",
+        sourceUrl: "https://www.planetary.org/press-releases/tps-endorses-hr-7273-nasa-authorization-act",
+        timestamp: "2026-12-15T10:00:00Z"
+      },
+      {
+        agency: "ESA",
+        category: "Space Science",
+        headline: "BepiColombo Mercury Planetary Orbiter Cleared for December 16 MOSIF Sunshield Ejection After Final Health Verification — Jettison Will Complete Last Structural Separation of Cruise Phase and Unlock MPO for Independent Orbital Maneuvering Toward April 2027 Science Orbit",
+        body: "ESA confirmed on December 15 that the BepiColombo Mercury Planetary Orbiter has passed all final health checks and is cleared for the planned ejection of the MOSIF sunshield and interface structure on December 16, completing the final structural separation in the BepiColombo mission stack following Mio's successful departure from MPO on December 9–10. MOSIF, which shielded JAXA's Mercury Magnetospheric Orbiter Mio from intense solar radiation during the eight-year cruise from Earth, remained attached to MPO after Mio's departure and must be jettisoned before MPO can conduct autonomous orbital maneuvers toward its final science configuration. Following the ejection, MPO will execute a series of orbital lowering maneuvers over approximately three months to reach the 480 × 1,500-kilometre elliptical science orbit targeted for April 2027, from which it will conduct coordinated measurements of Mercury's magnetic field, surface geology, and thin exosphere alongside Mio. Tomorrow's ejection marks the end of the cruise phase's hardware milestones and the beginning of BepiColombo's full two-spacecraft science campaign — the first time Mercury has been studied simultaneously from two orbiting observatories.",
+        sourceUrl: "https://www.dlr.de/en/latest/news/2026/bepicolombo-two-spacecraft-successfully-separate-at-mercury",
+        timestamp: "2026-12-15T07:00:00Z"
+      },
+      {
+        agency: "Blue Origin",
+        category: "Launch Vehicle",
+        headline: "Blue Origin Enters Final Activation Phase at Rebuilt Launch Complex 36A as New Glenn Return-to-Flight Nears — New Commercial-Crane Launch Architecture Replaces Destroyed Transporter-Erector With Late December or Early January Window as $10 Billion Fundraise Provides Long-Term Runway",
+        body: "Blue Origin is in the final activation and qualification phase of its rebuilt Launch Complex 36A at Cape Canaveral Space Force Base, targeting a New Glenn return-to-flight launch before the end of 2026 or in early January 2027 — roughly seven months after the May 28 explosion that destroyed the pad's original transporter-erector infrastructure and forced a complete ground-up rebuild. The rebuilt facility adopts a commercial crane concept of operations in which New Glenn is raised vertically and mated to the pad using a fixed crane tower rather than the hydraulic transporter-erector that failed in May, a design that also simplifies turnaround operations for high-cadence campaigns. The company's $10 billion external funding round, which closed earlier this month at a $140 billion valuation with investors including Nvidia and OpenAI, provides financial runway for simultaneous pad reconstruction and a commercial launch backlog that includes 120 missions for Amazon's Project Kuiper broadband constellation beginning in 2029. Sources close to the programme describe late December as achievable but suggest January 2027 as a more conservative return-to-flight estimate, given remaining pad qualification milestones and final vehicle checkouts before New Glenn can be declared flight-ready.",
+        sourceUrl: "https://www.space.com/space-exploration/launches-spacecraft/blue-origin-starts-rebuilding-launch-pad-damaged-by-new-glenn-rocket-explosion-and-it-will-look-very-different-when-its-done/",
+        timestamp: "2026-12-15T11:00:00Z"
+      }
+    ]
+  },
+
   "2026-12-14": {
     date: "December 14, 2026",
     stories: [
