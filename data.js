@@ -68,6 +68,52 @@ const AGENCIES = [
 
 const DIGESTS = {
 
+  "2026-12-16": {
+    date: "December 16, 2026",
+    stories: [
+      {
+        agency: "ESA",
+        category: "Space Science",
+        headline: "BepiColombo Mercury Planetary Orbiter Successfully Ejects MOSIF Sunshield on December 16 — Final Structural Separation Completes Cruise Phase Hardware Milestones and Clears MPO for Independent Orbital Maneuvering Toward April 2027 Science Orbit Alongside Mio",
+        body: "ESA confirmed that the BepiColombo Mercury Planetary Orbiter successfully ejected the MOSIF sunshield and interface structure on December 16, completing the final structural separation in the BepiColombo mission stack following JAXA's Mercury Magnetospheric Orbiter Mio's departure from the cruise stack on December 9–10. MOSIF had shielded Mio from intense solar radiation during the eight-year cruise from Earth and needed to be jettisoned before MPO could conduct autonomous orbital maneuvers toward its final science configuration. Following today's ejection, MPO will execute a series of orbital lowering maneuvers over approximately three months to reach its targeted 480 × 1,500-kilometre elliptical science orbit in April 2027, from which it will conduct coordinated measurements of Mercury's magnetic field, surface geology, and thin exosphere alongside Mio. December 16 marks the end of BepiColombo's cruise-phase hardware milestones and the beginning of the mission's full two-spacecraft science campaign — the first time Mercury has been studied simultaneously from two orbiting observatories.",
+        sourceUrl: "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo",
+        timestamp: "2026-12-16T10:00:00Z"
+      },
+      {
+        agency: "SpaceX",
+        category: "National Security Space",
+        headline: "SpaceX Launches USSF-491 Classified U.S. Space Force Mission From Vandenberg on December 16 Evening — Falcon 9 Booster Targets Pacific Droneship Landing as Year-End National Security Launch Cadence Continues Ahead of Starship Flight 16 on December 20",
+        body: "SpaceX launched the USSF-491 classified U.S. Space Force mission from Space Launch Complex 4 East at Vandenberg Space Force Base on the evening of December 16 during a window opening at approximately 7:21 p.m. Pacific Time (02:21 UTC December 17), with the Falcon 9 first-stage booster targeting a landing on the Pacific droneship Of Course I Still Love You. Residents of Santa Barbara, San Luis Obispo, and Ventura counties were advised of potential sonic booms associated with the booster reentry. Full payload details remain classified per standard Space Force practice, with no official information released regarding the nature, orbit, or purpose of the spacecraft. The USSF-491 mission continues SpaceX's dominant position as the primary U.S. government launch provider, sustaining a heavy national-security launch cadence through December while the company simultaneously finalises preparations for Starship Flight 16 from Starbase, Texas, currently targeting December 20.",
+        sourceUrl: "https://nextspaceflight.com/launches/?f=agency_1",
+        timestamp: "2026-12-17T02:21:00Z"
+      },
+      {
+        agency: "NASA",
+        category: "Space Science",
+        headline: "Nancy Grace Roman Space Telescope Coronagraphic Instrument Achieves First On-Sky Demonstration on Bright Star Beta Carinae — CGI Milestone Validates Direct Exoplanet Imaging Capability Ahead of Roman's Full Science Operations and Clears Key Commissioning Checkpoint",
+        body: "NASA's Nancy Grace Roman Space Telescope successfully demonstrated its Coronagraphic Instrument on-sky for the first time, using the nearby bright star Beta Carinae as a test target to validate the instrument's ability to suppress stellar light and reveal faint structures in its immediate vicinity — a capability essential for directly imaging exoplanets and circumstellar debris disks. The CGI employs a deformable mirror system and sophisticated wavefront sensing to achieve contrast ratios orders of magnitude better than Hubble, potentially allowing Roman to directly image Jupiter-like planets around nearby stars for the first time. The successful demonstration clears a critical commissioning checkpoint for Roman's high-contrast imaging programme and confirms that the observatory's optical performance and coronagraphic hardware are functioning as designed following launch. Full science operations with the CGI are expected to begin in 2027 as part of Roman's core survey programme, which will also conduct the largest ever infrared sky survey to study dark energy and the structure of the universe.",
+        sourceUrl: "https://www.nasa.gov/nancy-grace-roman-space-telescope/",
+        timestamp: "2026-12-16T16:00:00Z"
+      },
+      {
+        agency: "CNSA",
+        category: "Space Science",
+        headline: "China's Xuntian Space Station Telescope Launch Slips to Early 2027 as Integration and Performance Testing Extends Beyond December Window — CSST Will Fly on Long March 5B From Wenchang to Co-Orbit With Tiangong Station for Servicing Access During Wide-Field Survey",
+        body: "China's ambitious Xuntian space station telescope — also known as the Chinese Space Station Telescope or CSST — will not launch in December 2026 as previously planned, with Chinese Academy of Sciences officials confirming the mission has slipped into early 2027 following the extension of full-performance simulation testing and launch-base integration procedures at Wenchang. Xuntian's 2.5-metre primary mirror gives it a field of view approximately 350 times wider than Hubble while achieving comparable resolution, enabling it to conduct a sky survey covering 17,500 square degrees over ten years to probe dark energy, map dark matter cosmic structure, study the evolution of the Milky Way, and directly image exoplanets. The telescope is designed to co-orbit with the Tiangong space station at similar altitude so that visiting Shenzhou crews can perform servicing and instrument-upgrade missions, a capability modelled on the Hubble servicing missions that significantly extended that telescope's science life. The slip does not affect the scientific programme's scope; officials described the additional time as necessary to complete qualification testing and confirmed the mission remains on track for a 2027 launch on a Long March 5B rocket.",
+        sourceUrl: "https://www.space.com/astronomy/china-previews-how-powerful-its-new-xuntian-space-telescope-will-be-ahead-of-2027-launch-video",
+        timestamp: "2026-12-16T06:00:00Z"
+      },
+      {
+        agency: "ISRO",
+        category: "Satellite Applications",
+        headline: "ISRO's NVS-03 NavIC Navigation Satellite Fully Operational, Restoring India's Indigenous Positioning Network to Minimum Four-Satellite Constellation — Atomic Clocks Performing Nominally at 111.75° East Geostationary Slot as Agency Outlines Two New Launch Pads for 50 Annual Launches",
+        body: "The Indian Space Research Organisation declared its NVS-03 navigation satellite fully operational on December 3, 2026, restoring India's NavIC regional navigation system to the minimum four-satellite geostationary constellation needed for independent positioning, navigation, and timing services over India and regions up to 1,500 kilometres beyond its borders. NVS-03, launched aboard a GSLV-F18 from Sriharikota on October 30, completed on-orbit testing and was placed in its assigned geostationary slot at 111.75° East; ISRO confirmed all three atomic clocks aboard are performing satisfactorily, with the satellite transmitting on the new civilian L1 band in addition to the legacy L5 and S-band signals. The operationalisation comes after a previous NavIC satellite experienced clock anomalies that degraded constellation coverage, and NVS-03's arrival restores full-service coverage while ISRO continues work on additional second-generation NVS satellites to provide redundancy. Separately, ISRO Chairman V. Narayanan announced plans to construct two new launch pads at Sriharikota to support a target of 50 annual launches within five years, up from the current cadence, as the agency positions itself for expanded commercial and government mission demand.",
+        sourceUrl: "https://www.spacelive.in/2026/12/isros-nvs-03-satellite-enters-service.html",
+        timestamp: "2026-12-16T08:00:00Z"
+      }
+    ]
+  },
+
   "2026-12-15": {
     date: "December 15, 2026",
     stories: [
