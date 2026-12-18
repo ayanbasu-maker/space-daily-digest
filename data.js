@@ -68,6 +68,52 @@ const AGENCIES = [
 
 const DIGESTS = {
 
+  "2026-12-18": {
+    date: "December 18, 2026",
+    stories: [
+      {
+        agency: "NASA",
+        category: "Deep Space",
+        headline: "Europa Clipper Completes Earth Gravity Assist on Its Way to Jupiter",
+        body: "NASA's Europa Clipper swung past Earth on December 3, its second gravity assist, passing at roughly 3,200 km altitude. The flyby saved propellant and raised the spacecraft's speed toward Jupiter. All nine instruments were on, and the magnetometer used Earth's field for its only post-launch absolute calibration. Jupiter orbit insertion is scheduled for April 11, 2030.",
+        sourceUrl: "https://newspaceeconomy.ca/2026/12/04/europa-clipper-completes-earth-gravity-assist-december-2026/",
+        timestamp: "2026-12-18T09:00:00Z"
+      },
+      {
+        agency: "ESA",
+        category: "Space Science",
+        headline: "BepiColombo Settles Into Mercury Arrival Phase as ESA and JAXA Orbiters Prepare to Separate",
+        body: "ESA's BepiColombo entered Mercury orbit on November 21 after an eight-year journey, although a software issue shortened a thruster burn and teams investigated. ESA's Mercury Planetary Orbiter and JAXA's Mio were scheduled to separate on December 9-10. The science phase is due to begin in April 2027.",
+        sourceUrl: "https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury",
+        timestamp: "2026-12-18T08:00:00Z"
+      },
+      {
+        agency: "Blue Origin",
+        category: "Launch Vehicle",
+        headline: "Blue Origin Targets More Than 20 New Glenn Launches in 2027 as Return to Flight Slips to January",
+        body: "Blue Origin has moved New Glenn's return to flight from December 2026 to January 2027 while Launch Complex 36 is rebuilt after the May 28 hotfire accident that destroyed a rocket. A December 11 report says the company is now aiming for more than 20 New Glenn launches in 2027.",
+        sourceUrl: "https://www.advanced-television.com/2026/12/11/blue-origin-wants-20-launches-in-2027/",
+        timestamp: "2026-12-18T10:00:00Z"
+      },
+      {
+        agency: "ISRO",
+        category: "Launch Vehicle",
+        headline: "ISRO Plans PSLV Return to Flight in Early 2027 After Two Successive Failures",
+        body: "A December 1 report says ISRO intends to resume PSLV flights early next year after two consecutive failures. The agency is also on track to miss its target of 17 launches in the fiscal year ending in March.",
+        sourceUrl: "https://www.businesstoday.in/india/story/isro-to-launch-pslv-next-month-after-two-successive-failures-says-report-570469-2026-12-01",
+        timestamp: "2026-12-18T07:00:00Z"
+      },
+      {
+        agency: "SpaceX",
+        category: "Launch Vehicle",
+        headline: "Starship Flight 16 Preparations Continue Ahead of Planned December 20 Window",
+        body: "SpaceX is preparing Starship Flight 16 from Starbase, with a launch window reported to open December 20 at 3:00 p.m. CT and backup dates on December 21 and 22. Launch trackers show some listings slightly later, so the date could still move.",
+        sourceUrl: "https://starlust.org/spacex-sets-december-20-launch-window-for-starship-flight-16-heres-what-could-delay-it-until-2027/",
+        timestamp: "2026-12-18T12:00:00Z"
+      }
+    ]
+  },
+
   "2026-12-17": {
     date: "December 17, 2026",
     stories: [
