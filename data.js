@@ -68,6 +68,60 @@ const AGENCIES = [
 
 const DIGESTS = {
 
+  "2026-12-19": {
+    date: "December 19, 2026",
+    stories: [
+      {
+        agency: "SpaceX",
+        category: "Launch",
+        headline: "SpaceX Falcon 9 Targets Amazon Leo Launch as Starship Flight 16 Looms",
+        body: "A Falcon 9 was scheduled to lift off from Cape Canaveral at 08:53 UTC on December 19 carrying Amazon Leo satellites, with a drone-ship booster landing planned. Weather odds were 55% favorable. On December 20, SpaceX plans Starship Flight 16 from Starbase, its last of 2026, which will attempt a double landing of both stages.",
+        sourceUrl: "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live",
+        timestamp: "2026-12-19T09:00:00Z"
+      },
+      {
+        agency: "NASA",
+        category: "Policy",
+        headline: "NASA Authorization Act of 2026 Passes Senate and Heads to the President",
+        body: "The Senate passed the NASA Authorization Act of 2026, sending it to the president for an expected signature. The bill authorizes $26 billion for NASA in fiscal year 2027 and supports the agency's Moon Base plans. Separately, NASA announced it is targeting January 19 for the Starliner uncrewed return flight.",
+        sourceUrl: "https://commerce.senate.gov/press/dem/release/nasa-authorization-act-passes-senate-goes-to-presidents-desk",
+        timestamp: "2026-12-19T10:00:00Z"
+      },
+      {
+        agency: "ESA",
+        category: "Policy",
+        headline: "ESA Member States Reallocate €260 Million to Study European Crewed Spaceflight",
+        body: "At a December 15 ministerial meeting in Rome, ESA member states unanimously reallocated €260 million to study European crewed spacecraft, lunar landers and reusable rockets. The move gives early backing to a proposed ten-year, €10 billion exploration program that goes to ministers at the 2028 budget meeting. Its fate depends on member states raising budgets. ESA also postponed the Ariane 6 launch of MetOp-SG-B1 that had been set for December 18.",
+        sourceUrl: "https://payloadspace.com/esa-ends-2026-on-a-path-to-independence/",
+        timestamp: "2026-12-19T11:00:00Z"
+      },
+      {
+        agency: "ISRO",
+        category: "Human Spaceflight",
+        headline: "ISRO Tests Two-Stage Gaganyaan Parachute System",
+        body: "ISRO tested a new two-stage reefing parachute for the Gaganyaan crew module on December 15, together with DRDO, the Indian Air Force and the Indian Army. The ISRO chairman has said the rocket systems for the crewed program are ready and the orbital module is in final integration.",
+        sourceUrl: "https://www.dtnext.in/news/tamilnadu/isro-tests-2-stage-parachuting-with-gaganyaan-module",
+        timestamp: "2026-12-19T12:00:00Z"
+      },
+      {
+        agency: "Blue Origin",
+        category: "Launch Vehicle",
+        headline: "Blue Origin Nears Completion of New Glenn Pad Rebuild Ahead of January Return to Flight",
+        body: "Most of the rebuild at Launch Complex 36 is complete after the May 28 hotfire explosion, which Blue Origin traced to a main oxygen valve on a BE-4 engine. Return to flight is targeted for January 2027. Amazon also agreed to buy 120 New Glenn launches starting in 2029.",
+        sourceUrl: "https://satnews.com/2026/12/03/amazon-buys-120-new-glenn-launches-from-blue-origin-starting-in-2029/",
+        timestamp: "2026-12-19T13:00:00Z"
+      },
+      {
+        agency: "CNSA",
+        category: "Space Security",
+        headline: "China Activates National Centers to Track Space Debris and Respond to Orbital Incidents",
+        body: "China has switched on a National Space Security Emergency Response and Control Center and a National Space Object Surveillance Center, according to CGTN on December 17. The centers will monitor Chinese spacecraft and coordinate responses to security incidents and debris threats in orbit.",
+        sourceUrl: "https://news.cgtn.com/news/2026-12-17/China-switches-on-space-hubs-to-track-cosmic-junk-and-stop-crashes-1SX3JIp8q8o/p.html",
+        timestamp: "2026-12-19T14:00:00Z"
+      }
+    ]
+  },
+
   "2026-12-18": {
     date: "December 18, 2026",
     stories: [
