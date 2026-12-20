@@ -68,6 +68,52 @@ const AGENCIES = [
 
 const DIGESTS = {
 
+  "2026-12-20": {
+    date: "December 20, 2026",
+    stories: [
+      {
+        agency: "SpaceX",
+        category: "Launch",
+        headline: "SpaceX Readies Starship Flight 16 for First Attempt at Catching Both Stages",
+        body: "SpaceX is targeting Starship Flight 16 from Starbase on December 20, with backup dates on December 21 and 22. The mission will try to catch both the Super Heavy booster and the Starship upper stage, which would be a first. It follows Flight 15, when the ship was caught but the booster fell short after only 32 of 33 Raptor engines relit. This flight carries 24 Starlink V3 satellites, and SpaceX added booster propellant reserves and changed the ship's heat shield.",
+        sourceUrl: "https://tech.yahoo.com/science/articles/starship-flight-16-spacex-try-113033324.html",
+        timestamp: "2026-12-20T12:00:00Z"
+      },
+      {
+        agency: "Blue Origin",
+        category: "Launch Vehicles",
+        headline: "Blue Origin Targets 20+ New Glenn Launches in 2027 as Return to Flight Slips to January",
+        body: "Blue Origin is aiming for more than 20 New Glenn launches in 2027, according to a December 11 report. The rocket's return to flight has slipped from December 2026 to January 2027. The delay comes from reconstruction at Launch Complex 36 after a May 28 accident, in which a New Glenn was destroyed during an integrated hotfire test. Amazon Leo is among the major customers waiting on the vehicle.",
+        sourceUrl: "https://www.advanced-television.com/2026/12/11/blue-origin-wants-20-launches-in-2027/",
+        timestamp: "2026-12-20T12:05:00Z"
+      },
+      {
+        agency: "ISRO",
+        category: "Human Spaceflight",
+        headline: "ISRO Tests Gaganyaan Parachute System and Publishes 2026 Year-End Review",
+        body: "A new two-stage reefing parachute design was tested on December 15 in Sheopur, Madhya Pradesh, supporting preparations for the uncrewed Gaganyaan G1 mission. The Department of Space released its 2026 year-end review on December 17. It reports that the NVS-03 satellite became operational on December 3, restoring NavIC navigation service with four satellites. ISRO plans to resume PSLV flights in early 2027 after two failures.",
+        sourceUrl: "https://ddindia.co.in/2026/12/department-of-space-year-end-review-2026-isro-records-major-milestones-in-space-exploration-gaganyaan-and-commercial-launches/",
+        timestamp: "2026-12-20T12:10:00Z"
+      },
+      {
+        agency: "CNSA",
+        category: "Space Telescope",
+        headline: "China's Xuntian Space Telescope Now Expected to Launch in Early 2027",
+        body: "Recent reporting indicates China's Xuntian space telescope is being prepared for launch as soon as early 2027, slipping from earlier late-2026 expectations. It will fly on a Long March 5B and orbit near the Tiangong space station, with the ability to dock for servicing. China has also previewed the instrument's capabilities ahead of the launch.",
+        sourceUrl: "https://tech.yahoo.com/science/articles/china-previews-powerful-xuntian-space-160000081.html",
+        timestamp: "2026-12-20T12:15:00Z"
+      },
+      {
+        agency: "ESA",
+        category: "Governance",
+        headline: "ESA Council Meets After Rome Ministerial on European Space Exploration",
+        body: "ESA member-state ministers met in Rome on December 15 to set political direction for European human and robotic space exploration. The ESA Council then met on December 16-17, reportedly approving international cooperation agreements, including one for a deep-space antenna in Chile and extensions of NASA partnerships. Separately, BepiColombo's two orbiters were due to separate on December 9-10, with science operations expected to begin in April 2027.",
+        sourceUrl: "https://www.esa.int/About_Us/Corporate_news/ESA_s_highlights_for_2026",
+        timestamp: "2026-12-20T12:20:00Z"
+      }
+    ]
+  },
+
   "2026-12-19": {
     date: "December 19, 2026",
     stories: [
