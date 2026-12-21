@@ -68,6 +68,52 @@ const AGENCIES = [
 
 const DIGESTS = {
 
+  "2026-12-21": {
+    date: "December 21, 2026",
+    stories: [
+      {
+        agency: "NASA",
+        category: "Planetary Science",
+        headline: "Europa Clipper Prepares High-Speed Earth Flyby to Slingshot Toward Jupiter",
+        body: "NASA's Europa Clipper is preparing for a close flyby of Earth that will use gravity to send it on toward Jupiter and its moon Europa, one of the solar system's most promising potentially habitable worlds. The maneuver is a key step on the spacecraft's journey to study the icy moon's ocean and surface.",
+        sourceUrl: "https://www.sciencedaily.com/news/space_time/nasa",
+        timestamp: "2026-12-21T14:00:00Z"
+      },
+      {
+        agency: "SpaceX",
+        category: "Launch",
+        headline: "SpaceX Eyes Another Starlink Launch as 2026 Falcon Cadence Trails Last Year",
+        body: "A batch of Starlink v2-mini satellites is listed for liftoff on December 21 at 20:30 GMT, though schedules can shift. Recent Falcon 9 missions include the classified USSF-491 flight on December 16 and NROL-53 from Vandenberg on December 11. SpaceX has logged 136 orbital launch attempts in 2026, down from 166 at this point in 2025. The date of Starship's 16th test flight remains unconfirmed.",
+        sourceUrl: "https://nextspaceflight.com/launches/details/8485/",
+        timestamp: "2026-12-21T14:05:00Z"
+      },
+      {
+        agency: "Blue Origin",
+        category: "Spacecraft",
+        headline: "Blue Origin's Raven Spacecraft in Thermal Vacuum Testing at NASA Marshall",
+        body: "Blue Origin's Blue Ring spacecraft, now renamed Raven, was in thermal vacuum testing at NASA's Marshall Space Flight Center as of mid-December. The company is also rebuilding its New Glenn launch pad after a May 2026 static-fire explosion, with return to flight targeted for around January 2027.",
+        sourceUrl: "https://modemworld.me/tag/blue-origin/",
+        timestamp: "2026-12-21T14:10:00Z"
+      },
+      {
+        agency: "ISRO",
+        category: "Launch",
+        headline: "ISRO's LVM3-M6 Set to Carry US BlueBird Block-2 Satellite on December 24",
+        body: "ISRO's LVM3-M6 mission is scheduled to launch the American BlueBird Block-2 communications satellite on December 24. The agency has also continued qualification testing of drogue parachutes for the Gaganyaan crew mission.",
+        sourceUrl: "https://spacetoday.net/index.php/about/getarticle.php3?id=479464",
+        timestamp: "2026-12-21T14:15:00Z"
+      },
+      {
+        agency: "ESA",
+        category: "Science",
+        headline: "BepiColombo Reaches Mercury Orbit as ESA Postpones Weather Satellite Launch",
+        body: "After an eight-year journey, the ESA-JAXA BepiColombo mission has deployed its two spacecraft into orbit around Mercury. Separately, ESA confirmed on December 18 that a weather satellite launch has been postponed, with no replacement date given in the coverage found.",
+        sourceUrl: "https://www.sciencedaily.com/news/space_time/nasa",
+        timestamp: "2026-12-21T14:20:00Z"
+      }
+    ]
+  },
+
   "2026-12-20": {
     date: "December 20, 2026",
     stories: [
