@@ -68,6 +68,60 @@ const AGENCIES = [
 
 const DIGESTS = {
 
+  "2026-12-22": {
+    date: "December 22, 2026",
+    stories: [
+      {
+        agency: "NASA",
+        category: "Planetary Science",
+        headline: "BepiColombo Splits Into Two Orbiters at Mercury",
+        body: "The ESA/JAXA BepiColombo mission, after eight years as a single composite spacecraft, has deployed its two independent orbiters around Mercury as of December 11. The Mercury Planetary Orbiter and Japan's Mio orbiter will now study the planet's magnetic field, surface and exosphere. The milestone is also covered in NASA's science news feed.",
+        sourceUrl: "https://www.sciencedaily.com/news/space_time/nasa",
+        timestamp: "2026-12-22T14:00:00Z"
+      },
+      {
+        agency: "SpaceX",
+        category: "Launch",
+        headline: "Starlink Group 15-19 Falcon 9 Mission Listed Around December 21-22",
+        body: "A Falcon 9 carrying Starlink Group 15-19 satellites is listed with a launch window running from December 21 at 20:30 UTC into December 22, with one listing giving 20:16 UTC on December 22. Launch schedules disagree on the exact date, so the final liftoff time is unconfirmed.",
+        sourceUrl: "https://www.rocketlaunch.live/launch/starlink-group-15-19",
+        timestamp: "2026-12-22T14:05:00Z"
+      },
+      {
+        agency: "Blue Origin",
+        category: "Launch Vehicle",
+        headline: "New Glenn Second Stage Completes First Hotfire at Stennis",
+        body: "Blue Origin reported in early December that a New Glenn second stage completed its first hotfire at NASA's Stennis Space Center. The company also continues to expand its manifest, with Amazon Leo reportedly ordering 120 incremental New Glenn launches starting in 2029.",
+        sourceUrl: "https://spaceflightnow.com/category/new-glenn/page/2/",
+        timestamp: "2026-12-22T14:10:00Z"
+      },
+      {
+        agency: "ISRO",
+        category: "Human Spaceflight",
+        headline: "ISRO Tests New Gaganyaan Parachute Design as NavIC Returns to Full Service",
+        body: "ISRO tested a new two-stage reefing parachute design on December 15 in Sheopur, Madhya Pradesh, ahead of Gaganyaan flights. Chairman V. Narayanan has targeted the G-1 uncrewed mission for the first quarter of 2027, though some officials see April 2027 as more likely. Separately, NVS-03 was declared operational on December 3, restoring NavIC to a four-satellite constellation.",
+        sourceUrl: "https://ddindia.co.in/2026/12/department-of-space-year-end-review-2026-isro-records-major-milestones-in-space-exploration-gaganyaan-and-commercial-launches/",
+        timestamp: "2026-12-22T14:15:00Z"
+      },
+      {
+        agency: "CNSA",
+        category: "Commercial Space",
+        headline: "China's Commercial Launch Sector on Track for Record Year",
+        body: "China had conducted 59 commercial launches and placed more than 410 commercial satellites in orbit by the end of November, according to the CNSA. The agency also released Version 1.0 of a standard system for reusable launch vehicles, covering design through recovery and reuse.",
+        sourceUrl: "https://www.bastillepost.com/global/article/6431608-chinas-commercial-space-sector-on-track-for-record-year-as-launch-activity-surges",
+        timestamp: "2026-12-22T14:20:00Z"
+      },
+      {
+        agency: "ESA",
+        category: "Policy",
+        headline: "ESA Members Commit to Boosting Space Investment After Rome Meeting",
+        body: "ESA member states met in Rome on December 15-17 and took steps toward a European human spaceflight transport capability, a stronger Moon presence and future low Earth orbit options. Ministers gave ESA a mandate to develop autonomous European capabilities in space exploration. The next scheduled event is a January 5 press event ahead of astronaut Sophie Adenot's ISS mission.",
+        sourceUrl: "https://www.advanced-television.com/2026/12/16/esa-members-commit-to-boosting-space-investments/",
+        timestamp: "2026-12-22T14:25:00Z"
+      }
+    ]
+  },
+
   "2026-12-21": {
     date: "December 21, 2026",
     stories: [
