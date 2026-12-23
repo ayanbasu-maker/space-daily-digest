@@ -68,6 +68,52 @@ const AGENCIES = [
 
 const DIGESTS = {
 
+  "2026-12-23": {
+    date: "December 23, 2026",
+    stories: [
+      {
+        agency: "NASA",
+        category: "Exploration",
+        headline: "NASA Prepares to Send Astronauts to Live and Work on the Moon",
+        body: "NASA Marshall says the agency is preparing for astronauts to live and work on the Moon, and held a livestream on December 21 outlining its Moon Base vision. The agency noted that how crews are supported from Earth will be critical to mission operations. Separately, an Ars Technica report raises the question of whether flight controllers will have enough authority over commercial lunar landers in an emergency.",
+        sourceUrl: "https://www.nasa.gov/news/",
+        timestamp: "2026-12-23T14:00:00Z"
+      },
+      {
+        agency: "SpaceX",
+        category: "Starship",
+        headline: "Starship Flight 16 Attempt Aims for First Full Recovery of an Orbital Launch System",
+        body: "AP coverage dated December 21 describes a redo of Starship's 16th test flight after Sunday's attempt was scrubbed when fuel leaked from ground equipment. SpaceX says success would mark the first full recovery of an orbital launch system, with the booster returning to the pad. Falcon 9 also continued its Starlink cadence, with a 27-satellite v2-mini mission listed for December 21.",
+        sourceUrl: "https://abc7chicago.com/post/spacex-launch-today-starship-blasts-off-16th-test-flight-aiming-double-catch-back-pad-live/20185719/",
+        timestamp: "2026-12-23T14:05:00Z"
+      },
+      {
+        agency: "Blue Origin",
+        category: "Launch Vehicle",
+        headline: "New Glenn Return to Flight Slips Again Into 2027",
+        body: "A December 21 report says Blue Origin has again pushed back New Glenn's return to flight, following the May 28 incident that destroyed the rocket and damaged Launch Complex 36. The company had earlier moved the target from December 2026 to January 2027 while the pad is rebuilt. Blue Origin is still targeting more than 20 New Glenn launches in 2027.",
+        sourceUrl: "https://www.advanced-television.com/2026/12/21/blue-origins-catastrophic-delay/",
+        timestamp: "2026-12-23T14:10:00Z"
+      },
+      {
+        agency: "ISRO",
+        category: "Human Spaceflight",
+        headline: "ISRO Year-End Review: Gaganyaan G-1 Targeted for Early 2027",
+        body: "ISRO's 2026 year-end reviews highlight a December 15 test of a new two-stage reefing parachute for Gaganyaan and the December 3 operational declaration of NVS-03, which restored NavIC to four satellites. Chairman V. Narayanan has aimed for G-1 and PSLV-N1 in the first quarter of 2027, though some officials see April as more likely. ISRO is also expected to fall short of its 17-launch target for the fiscal year.",
+        sourceUrl: "https://ddindia.co.in/2026/12/department-of-space-year-end-review-2026-isro-records-major-milestones-in-space-exploration-gaganyaan-and-commercial-launches/",
+        timestamp: "2026-12-23T14:15:00Z"
+      },
+      {
+        agency: "CNSA",
+        category: "Launch",
+        headline: "China Launches 32nd Batch of Satellites for State-Run Internet Network",
+        body: "China launched the 32nd group of low-orbit internet satellites on a Long March 8A from the Hainan commercial launch site on December 21. The satellites were placed into orbit, according to China Daily and TASS. The launch continues the build-out of the state-run SatNet constellation.",
+        sourceUrl: "https://global.chinadaily.com.cn/a/202612/21/WS6b28c1bde4b03ebf851a3896.html",
+        timestamp: "2026-12-23T14:20:00Z"
+      }
+    ]
+  },
+
   "2026-12-22": {
     date: "December 22, 2026",
     stories: [
