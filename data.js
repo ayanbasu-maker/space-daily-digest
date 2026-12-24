@@ -68,6 +68,52 @@ const AGENCIES = [
 
 const DIGESTS = {
 
+  "2026-12-24": {
+    date: "December 24, 2026",
+    stories: [
+      {
+        agency: "SpaceX",
+        category: "Starship",
+        headline: "SpaceX Catches First V3 Super Heavy Booster on Starship Flight 16",
+        body: "SpaceX caught the Super Heavy booster with the launch tower about 6.5 minutes after liftoff from Starbase, reported as the first catch of a third-generation booster. It is also the first booster catch since Flight 8 in March 2025, ending a gap of roughly 21 months. The flight deployed 24 Starlink V3 satellites, and some outlets also report a ship catch, which was not widely confirmed at the time of writing.",
+        sourceUrl: "https://engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16",
+        timestamp: "2026-12-24T14:00:00Z"
+      },
+      {
+        agency: "ESA",
+        category: "Launch",
+        headline: "Ariane 6 MetOp-SG-B1 Launch Slips to Early January 2027",
+        body: "Arianespace said on December 22 that Ariane 6 flight VA272, carrying the MetOp-SG-B1 weather satellite, is now planned for early January 2027. The delay follows a technical event affecting ground-support equipment, after earlier weather-related postponements. A Vega-C launch of small radar Earth-observation satellites has also been pushed back because of the rescheduling.",
+        sourceUrl: "https://www.meteoweb.eu/2026/12/il-meteo-impone-un-altro-stop-il-lancio-di-metop-sg-b1-su-ariane-6-slitta-al-23-dicembre/1002018817/",
+        timestamp: "2026-12-24T14:05:00Z"
+      },
+      {
+        agency: "CNSA",
+        category: "Launch",
+        headline: "China Launches 32nd Batch of Satellites for State-Run Internet Constellation",
+        body: "A Long March 8A rocket lifted off from Hainan on December 21, carrying the 32nd group of low-orbit internet satellites for China's state-run network. The mission was China's 97th space launch of the year and the 688th flight of the Long March rocket family.",
+        sourceUrl: "https://global.chinadaily.com.cn/a/202612/21/WS6b28c1bde4b03ebf851a3896.html",
+        timestamp: "2026-12-24T14:10:00Z"
+      },
+      {
+        agency: "NASA",
+        category: "Exploration",
+        headline: "NASA Publishes Year-End Review: 'Golden Age' 2026 From Moon to Mars",
+        body: "NASA released a 2026 recap highlighting Artemis II sending astronauts around the Moon for the first time in over 50 years. The review also points to plans for a Moon Base and the launch of the Nancy Grace Roman Space Telescope.",
+        sourceUrl: "https://nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars",
+        timestamp: "2026-12-24T14:15:00Z"
+      },
+      {
+        agency: "Blue Origin",
+        category: "Spacecraft",
+        headline: "Blue Origin Renames Blue Ring Spacecraft 'Raven' as New Glenn Return Slips",
+        body: "Aviation Week reported on December 15 that Blue Origin renamed its multipurpose Blue Ring spacecraft Raven. The company's New Glenn return to flight has slipped again following the May pad incident, with the target now in 2027.",
+        sourceUrl: "https://www.advanced-television.com/2026/12/21/blue-origins-catastrophic-delay/",
+        timestamp: "2026-12-24T14:20:00Z"
+      }
+    ]
+  },
+
   "2026-12-23": {
     date: "December 23, 2026",
     stories: [
