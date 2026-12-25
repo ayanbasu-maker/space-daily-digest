@@ -68,6 +68,44 @@ const AGENCIES = [
 
 const DIGESTS = {
 
+  "2026-12-25": {
+    date: "December 25, 2026",
+    stories: [
+      {
+        agency: "SpaceX",
+        category: "Starship",
+        headline: "Starship Flight 16 Follow-Up: Reports Say Ship 43 Was Also Caught, a First for a Full Orbital Rocket",
+        body: "Following the Flight 16 launch on December 21 and the first V3 Super Heavy booster catch, several outlets report that Ship 43 was caught at Starbase on December 22. SpaceX is quoted as calling it the first time an entire orbital rocket has been recovered. The flight deployed 24 Starlink V3 satellites. Most of the ship-catch coverage comes from secondary outlets, so confirmation from SpaceX is worth checking.",
+        sourceUrl: "https://spaceq.ca/starship-flight-16-first-v3-booster-catch/",
+        timestamp: "2026-12-25T14:00:00Z"
+      },
+      {
+        agency: "ESA",
+        category: "Policy",
+        headline: "ESA Ministers Back Autonomous European Exploration Capability",
+        body: "At the mid-December ministerial meeting in Rome, member states took steps toward a European crewed transport capability, a stronger role on the Moon, and preparations for Low Earth Orbit. ESA will study options for a future European presence in LEO, including a possible European-led, human-tended outpost. Director General Josef Aschbacher called the decision historic.",
+        sourceUrl: "https://www.advanced-television.com/2026/12/16/esa-members-commit-to-boosting-space-investments/",
+        timestamp: "2026-12-25T14:05:00Z"
+      },
+      {
+        agency: "ISRO",
+        category: "Year in Review",
+        headline: "ISRO Year-End Review: NavIC Restored, Gaganyaan Parachute Tests Continue",
+        body: "The Department of Space's 2026 review notes that NVS-03, launched on GSLV-F18 on October 30, was declared operational on December 3, restoring NavIC navigation services with four satellites. On December 15, ISRO tested a new two-stage reefing parachute design for Gaganyaan in Sheopur, Madhya Pradesh. The uncrewed G1 mission is targeted for early 2027, though some reports suggest it may not fly before April.",
+        sourceUrl: "https://www.drishtiias.com/daily-updates/daily-news-analysis/department-of-space-year-end-review-2026",
+        timestamp: "2026-12-25T14:10:00Z"
+      },
+      {
+        agency: "Blue Origin",
+        category: "Launch",
+        headline: "New Glenn Return to Flight Slips Again as Blue Origin Eyes 20+ Launches in 2027",
+        body: "Reports dated December 21 say Blue Origin has again pushed back New Glenn's return to flight, following reconstruction work at Launch Complex 36 after a ground-testing accident. Other coverage points to launches planned for February and March 2027. The company completed the first New Glenn upper-stage hotfire at NASA Stennis on December 4 and is reportedly targeting more than 20 launches in 2027.",
+        sourceUrl: "https://www.advanced-television.com/2026/12/21/blue-origins-catastrophic-delay/",
+        timestamp: "2026-12-25T14:15:00Z"
+      }
+    ]
+  },
+
   "2026-12-24": {
     date: "December 24, 2026",
     stories: [
